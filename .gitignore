@@ -1,0 +1,9 @@
+# R session files, cached slow computations and run logs.
+cache/
+figures/logs/
+*.RData
+*.rds
+.Rhistory
+.Rproj.user/
+Rplots.pdf
+_dev/
