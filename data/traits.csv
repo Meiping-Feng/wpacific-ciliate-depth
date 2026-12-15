@@ -1,0 +1,60 @@
+species,morphotype,lorica_type,cell_L_um,cell_W_um,LOD_um,LOD_size_class,lorica_length_um,lorica_volume_divisor,body_volume_um3,ESD_um,ESD_basis,ESD_formula,ESD_donors,size_method,ref_id,n_refs
+Amphisiella sinica,aloricate,aloricate,159.7,34.9,,,,,,57.94,own species,cell L/W,,not stated,Li2016,1
+Anteholosticha sp. LLQ2007111302,aloricate,aloricate,87.1,37.4,,,,,,49.57,genus value (external),mean of donors,"Anteholosticha warreni (Song & Wilbert 1997, via Berger 2006)",protargol,Berger2006,1
+Aristerostoma sp. ATCC 50986,aloricate,aloricate,,,,,,,,,NA,NA,,NA,Pata2025,1
+Frontonia elegans,aloricate,aloricate,82.4,39.2,,,,,,50.21,own species,cell L/W,,not stated,Fan2013,1
+Frontonia leucas,aloricate,aloricate,,,,,,,,50.21,genus mean,mean of donors,Frontonia elegans,NA,Pata2025,1
+Gymnodinioides sp. JCC-2008,aloricate,aloricate,,,,,,,,,NA,NA,,NA,Pata2025,1
+Hemigastrostyla enigmatica,aloricate,aloricate,171.9,73.1,,,,,,97.21,own species,cell L/W,,protargol,Song2001,1
+Hemigastrostyla sp. JJM08111401,aloricate,aloricate,,,,,,,,97.21,genus mean,mean of donors,Hemigastrostyla enigmatica,NA,Pata2025,1
+Holosticha cf. heterofoissneri,aloricate,aloricate,116.5,44.9,,,,,,61.7,own species,cell L/W,,protargol,Berger2006,1
+Holosticha diademata,aloricate,aloricate,55.9,42.6,,,,,,46.64,own species,cell L/W,,protargol,Berger2006,1
+Laboea strobila,aloricate,aloricate,81.1,43.7,,,,,,53.70,own species,cell L/W,,not stated,Agatha2004,1
+Metaurostylopsis sinica,aloricate,aloricate,110,30,,,,,,46.26,own species,cell L/W,,in vivo,Shao2008a,1
+Novistrombidium sinicum,aloricate,aloricate,52.3,38.9,,,,,,42.93,own species,cell L/W,,not stated,Liu2009,1
+Novistrombidium testaceum,aloricate,aloricate,38,40,,,,,,39.32,own species,cell L/W,,protargol,Modeo2003,1
+Omegastrombidium elegans,aloricate,aloricate,40,23.5,,,,,,28.06,own species,cell L/W,,protargol,Liu2019,1
+Oxytricha sp. Ox_L1,aloricate,aloricate,,,,,,,,97.21,family mean,mean of donors,Hemigastrostyla enigmatica,NA,Pata2025,1
+Parastrombidinopsis minima,aloricate,aloricate,56.5,31.4,,,,,,38.19,own species,cell L/W,,protargol,Tsai2008,1
+Parastrombidinopsis shimi,aloricate,aloricate,162,102,,,,,,119.01,own species,cell L/W,,protargol,Kim2005,1
+Pseudoamphisiella elongata,aloricate,aloricate,,,,,,,,124.54,genus mean,mean of donors,Pseudoamphisiella lacazei,NA,Pata2025,1
+Pseudoamphisiella lacazei,aloricate,aloricate,207,96.6,,,,,,124.54,own species,cell L/W,,protargol,Lu2017,1
+Pseudotontonia simplicidens,aloricate,aloricate,51.6,29.3,,,,,,35.38,own species,cell L/W,,protargol,Liu2011,1
+Spirotontonia turbinata,aloricate,aloricate,82.5,42,,,,,,52.60,own species,cell L/W,,protargol,Liu2019,1
+Spirotrachelostyla tani,aloricate,aloricate,184.8,27.9,,,,,,52.4,own species,cell L/W,,protargol,HuSong2002,1
+Strobilidium sp.,aloricate,aloricate,,,,,,,,49.11,family mean,mean of donors,Pelagostrobilidium neptuni,NA,Pata2025,1
+Strombidinopsis acuminata,aloricate,aloricate,98,59,,,,,,69.87,own species,cell L/W,,not stated,Kim2010,1
+Strombidinopsis batos,aloricate,aloricate,17,14,,,,,,14.94,own species,cell L/W,,protargol,Lynn1991,1
+Strombidinopsis sp.,aloricate,aloricate,,,,,,,,42.41,genus mean,mean of donors,Strombidinopsis acuminata; Strombidinopsis batos,NA,Pata2025,1
+Strombidium apolatum,aloricate,aloricate,49.9,30.4,,,,,,35.86,own species,cell L/W,,protargol,Xu2005,1
+Strombidium basimorphum,aloricate,aloricate,53,52.4,,,,,,52.60,own species,cell L/W,,protargol,Liu2011,1
+Strombidium conicum,aloricate,aloricate,,,,,,,,38.57,genus mean,mean of donors,Strombidium apolatum; Strombidium basimorphum; Strombidium stylifer; Strombidium sulcatum,NA,Pata2025,1
+Strombidium sp. SBB99-1,aloricate,aloricate,,,,,,,,38.57,genus mean,mean of donors,Strombidium apolatum; Strombidium basimorphum; Strombidium stylifer; Strombidium sulcatum,NA,Pata2025,1
+Strombidium sp. SNB99-2,aloricate,aloricate,,,,,,,,38.57,genus mean,mean of donors,Strombidium apolatum; Strombidium basimorphum; Strombidium stylifer; Strombidium sulcatum,NA,Pata2025,1
+Strombidium stylifer,aloricate,aloricate,44,28,,,,,,32.55,own species,cell L/W,,protargol,Tsai2022,1
+Strombidium sulcatum,aloricate,aloricate,36.0,32.0,,,,,,33.28,own species,cell L/W,,protargol,Tsai2022,1
+Thigmokeronopsis stoecki,aloricate,aloricate,157.6,70.4,,,,,,92.09,own species,cell L/W,,not stated,Shao2008b,1
+Trachelostyla pediculiformis,aloricate,aloricate,99.7,30.6,,,,,,45.36,own species,cell L/W,,protargol,Gong2006,1
+Uroleptopsis citrina,aloricate,aloricate,155.0,41.0,,,,,,63.87,own species,cell L/W,,protargol,Berger2006,1
+Uronema marinum,aloricate,aloricate,34,15.8,,,,,,20.40,own species,cell L/W,,silver,Cheung1980,1
+Varistrombidium kielum,aloricate,aloricate,78,46,,,,,,54.85,own species,cell L/W,,protargol,Liu2019,1
+Amphorellopsis acuta,loricate,hyaline,,,36.4833333333333,36-40,103.555555555556,4,,41.00,own species,lorica volume / 3,,compiled,Zhang2012,1
+Eutintinnus fraknoi,loricate,hyaline,,,52.1619047619048,52-56,331.608333333333,4,,76.70,own species,lorica volume / 3,,compiled,Zhang2012,1
+Eutintinnus pectinis,loricate,hyaline,,,25,24-28,150,4,,36.06,own species,lorica volume / 3,,compiled,Zhang2012,1
+Metacylis angulata,loricate,hyaline,,,46.5,44-48,61,12,,28.01,own species,lorica volume / 3,,compiled,Zhang2012,1
+Rhabdonella hebe,loricate,hyaline,,,51.25,48-52,244.7,12,,47.49,own species,lorica volume / 3,,compiled,Zhang2012,1
+Salpingella acuminata,loricate,hyaline,,,37.6572455752212,36-40,290.4125,4,141000,64.58,own species,direct body volume,,compiled,Zhang2012,1
+Steenstrupiella steenstrupii,loricate,hyaline,,,36.35,36-40,147.522727272727,4,16000,31.26,own species,direct body volume,,compiled,Zhang2012,1
+Codonellopsis americana,loricate,partially agglutinated,,,35.5666666666667,32-36,96.25,4,,39.34,own species,lorica volume / 3,,compiled,Zhang2012,1
+Codonellopsis nipponica,loricate,partially agglutinated,,,59.5,56-60,137.5,4,,62.44,own species,lorica volume / 3,,compiled,Zhang2012,1
+Stenosemella nivalis,loricate,partially agglutinated,,,19.5208333333333,20-24,44.4423076923077,4,,20.38,own species,lorica volume / 3,,compiled,Zhang2012,1
+Stenosemella ventricosa,loricate,partially agglutinated,,,38.65,36-40,83.4,4,,39.64,own species,lorica volume / 3,,compiled,Zhang2012,1
+Tintinnidium mucicola,loricate,totally agglutinated,,,39.3333333333333,36-40,134.166666666667,4,,46.99,own species,lorica volume / 3,,compiled,Zhang2012,1
+Tintinnopsis cylindrica,loricate,totally agglutinated,,,40.4230769230769,40-44,202,4,,54.85,own species,lorica volume / 3,,compiled,Zhang2012,1
+Tintinnopsis lohmanni,loricate,totally agglutinated,,,43.92,40-44,83.642,4,,43.21,own species,lorica volume / 3,,compiled,Zhang2012,1
+Tintinnopsis radix,loricate,totally agglutinated,,,44.3181818181818,44-48,340.666666666667,4,,69.42,own species,lorica volume / 3,,compiled,Zhang2012,1
+Tintinnopsis sp. 3-QD-07111301,loricate,totally agglutinated,,,38.2278146853147,36-40,171.202166666667,4,,50.01,genus mean,lorica volume / 3,Tintinnopsis cylindrica; Tintinnopsis lohmanni; Tintinnopsis radix; Tintinnopsis uruguayensis,compiled,Zhang2012; Pata2025,2
+Tintinnopsis sp. HCB-2005,loricate,totally agglutinated,,,38.2278146853147,36-40,171.202166666667,4,,50.01,genus mean,lorica volume / 3,Tintinnopsis cylindrica; Tintinnopsis lohmanni; Tintinnopsis radix; Tintinnopsis uruguayensis,compiled,Zhang2012; Pata2025,2
+Tintinnopsis uruguayensis,loricate,totally agglutinated,,,24.25,24-28,58.5,4,,25.81,own species,lorica volume / 3,,compiled,Zhang2012,1
+Pelagostrobilidium neptuni,aloricate,aloricate,52.5,47.5,,,,,,49.11,own species,cell L/W,,protargol,Agatha2005,1
+Favella campanula,loricate,hyaline,,,71.08,68-72,163.5,4,,74.47,own species,lorica volume / 3,,compiled,Zhang2012,1
