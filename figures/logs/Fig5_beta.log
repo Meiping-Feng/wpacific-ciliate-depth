@@ -1,0 +1,84 @@
+species per group: all=59, aloricate=40, tintinnid=19, hyaline=8 
+  cache: fig5_beta_tests_v2
+  cache: fig5_b_richness_mantel_v1
+  cache: fig5_depth_tests_v3
+  figure: Fig5_beta (7.2 x 6.0 in)
+Warning messages:
+1: Removed 1 row containing missing values or values outside the scale range
+(`geom_smooth()`). 
+2: Removed 1 row containing missing values or values outside the scale range
+(`geom_smooth()`). 
+     group     axis zone5_R2 zone5_p zone5_thr95
+       all beta.jac   0.1257  0.0002      0.0934
+       all beta.jtu   0.0582  0.8046      0.1137
+       all beta.jne   0.2103  0.0014      0.1373
+ aloricate beta.jac   0.1052  0.0086      0.0942
+ aloricate beta.jtu   0.0658  0.6672      0.1211
+ aloricate beta.jne   0.1579  0.0183      0.1380
+ tintinnid beta.jac   0.1585  0.0001      0.1019
+ tintinnid beta.jtu   0.0998  0.2784      0.1467
+ tintinnid beta.jne   0.1964  0.0020      0.1341
+   hyaline beta.jac   0.1899  0.0001      0.1150
+   hyaline beta.jtu   0.0107  0.8191      0.2051
+   hyaline beta.jne   0.2521  0.0001      0.1338
+ scope    layer     group axis       R2      p  thr95 n_samples n_species
+  zone      tax       all  jac  0.12569 0.0002 0.0934        53        59
+  zone      tax       all  jtu  0.05817 0.8046 0.1137        53        59
+  zone      tax       all  jne  0.21030 0.0014 0.1373        53        59
+  zone esd_tree       all  jac  0.14252 0.0051 0.1107        53        57
+  zone esd_tree       all  jtu  0.03526 0.7852 0.1662        53        57
+  zone esd_tree       all  jne  0.17870 0.0057 0.1318        53        57
+  zone      tax aloricate  jac  0.10524 0.0086 0.0942        53        40
+  zone      tax aloricate  jtu  0.06579 0.6672 0.1211        53        40
+  zone      tax aloricate  jne  0.15792 0.0183 0.1380        53        40
+  zone esd_tree aloricate  jac  0.09922 0.1476 0.1171        53        38
+  zone esd_tree aloricate  jtu -0.00454 0.9133 0.1844        53        38
+  zone esd_tree aloricate  jne  0.13019 0.0465 0.1284        53        38
+  zone      tax tintinnid  jac  0.15850 0.0001 0.1019        53        19
+  zone      tax tintinnid  jtu  0.09979 0.2784 0.1467        53        19
+  zone      tax tintinnid  jne  0.19640 0.0020 0.1341        53        19
+  zone esd_tree tintinnid  jac  0.23165 0.0001 0.1255        53        19
+  zone esd_tree tintinnid  jtu  0.08399 0.4409 0.1777        53        19
+  zone esd_tree tintinnid  jne  0.26499 0.0002 0.1396        53        19
+  zone      tax   hyaline  jac  0.18986 0.0001 0.1150        53         8
+  zone      tax   hyaline  jtu  0.01065 0.8191 0.2051        53         8
+  zone      tax   hyaline  jne  0.25212 0.0001 0.1338        53         8
+  zone esd_tree   hyaline  jac  0.24418 0.0001 0.1271        53         8
+  zone esd_tree   hyaline  jtu  0.02191 0.7203 0.2401        53         8
+  zone esd_tree   hyaline  jne  0.29097 0.0001 0.1402        53         8
+ le200      tax       all  jac  0.09278 0.0001 0.0546        28        55
+ le200      tax       all  jtu  0.12252 0.0011 0.0711        28        55
+ le200      tax       all  jne  0.04947 0.2393 0.0922        28        55
+ le200 esd_tree       all  jac  0.19695 0.0004 0.0785        28        54
+ le200 esd_tree       all  jtu  0.24134 0.0010 0.1195        28        54
+ le200 esd_tree       all  jne  0.18199 0.0026 0.0938        28        54
+ le200      tax aloricate  jac  0.07935 0.0035 0.0569        28        36
+ le200      tax aloricate  jtu  0.14016 0.0005 0.0727        28        36
+ le200      tax aloricate  jne -0.01049 0.9956 0.0864        28        36
+ le200 esd_tree aloricate  jac  0.09499 0.0288 0.0818        28        35
+ le200 esd_tree aloricate  jtu  0.20054 0.0092 0.1303        28        35
+ le200 esd_tree aloricate  jne  0.05902 0.1610 0.0916        28        35
+ le200      tax tintinnid  jac  0.11520 0.0012 0.0634        28        19
+ le200      tax tintinnid  jtu  0.04347 0.4444 0.1133        28        19
+ le200      tax tintinnid  jne  0.15241 0.0105 0.1007        28        19
+ le200 esd_tree tintinnid  jac  0.25129 0.0004 0.0949        28        19
+ le200 esd_tree tintinnid  jtu  0.02536 0.5600 0.1606        28        19
+ le200 esd_tree tintinnid  jne  0.28547 0.0005 0.1088        28        19
+ le200      tax   hyaline  jac  0.20116 0.0001 0.0805        28         8
+ le200      tax   hyaline  jtu  0.06309 0.3382 0.1912        28         8
+ le200      tax   hyaline  jne  0.23712 0.0009 0.1020        28         8
+ le200 esd_tree   hyaline  jac  0.26902 0.0001 0.0948        28         8
+ le200 esd_tree   hyaline  jtu  0.03926 0.4470 0.2379        28         8
+ le200 esd_tree   hyaline  jne  0.30513 0.0002 0.1087        28         8
+ stratum     group Turnover Nestedness   SOR n_station
+  photic       all     71.3       28.7 0.443         6
+  pooled       all     72.3       27.7 0.569         6
+  photic aloricate     66.3       33.7 0.455         6
+  pooled aloricate     71.8       28.2 0.582         6
+  photic   hyaline     28.7       71.3 0.344         6
+  pooled   hyaline     35.0       65.0 0.451         6
+  photic tintinnid     39.5       60.5 0.421         6
+  pooled tintinnid     48.0       52.0 0.547         6
+ component     rho P_one_sided
+  beta.jne  0.9431       1e-04
+  beta.jtu -0.5328       1e+00

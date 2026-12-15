@@ -1,0 +1,7 @@
+"group","metric","mean_le200","mean_gt200","mw_p"
+"Aloricate","Relative abundance (%)",46.6558415569862,42.5271752181221,0.527048272287219
+"Aloricate","Species richness",12.75,9.16,0.00105061215389856
+"Hyaline","Relative abundance (%)",50.669803661479,57.0245737613063,0.368237598246696
+"Hyaline","Species richness",5.53571428571429,4.64,0.0610171252969962
+"Agglutinated","Relative abundance (%)",2.6743547815348,0.44825102057152,0.000405489743043563
+"Agglutinated","Species richness",3.64285714285714,1.72,0.000971066913289557

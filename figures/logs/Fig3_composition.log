@@ -1,0 +1,140 @@
+  figure: Fig3_composition (7.2 x 5.8 in)
+classes: core 6 (RA 0.815), intermediate 27 (0.184), satellite 26 (0.001)
+ number                    species lorica_type ESD_um
+      1      Salpingella acuminata     hyaline  64.58
+      2    Strombidium basimorphum   aloricate  52.60
+      3       Amphorellopsis acuta     hyaline  41.00
+      4  Pseudoamphisiella lacazei   aloricate 124.54
+      5    Strombidium sp. SNB99-2   aloricate  38.57
+      6 Parastrombidinopsis minima   aloricate  38.19
+ mean_relative_abundance_pct occupancy_pct
+                       36.44         100.0
+                       13.50          98.1
+                       10.24         100.0
+                       10.02          94.3
+                        9.64          94.3
+                        1.62          92.5
+ panel
+     a
+     b
+     b
+     b
+     c
+     c
+     c
+     d
+     d
+     d
+     e
+     f
+     f
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+  text
+                                                                                 test
+                                                   Spearman log10 mean RA ~ occupancy
+                                          Kruskal across zones, proportion of species
+                                          Kruskal across zones, proportion of species
+                                          Kruskal across zones, proportion of species
+                                             Kruskal across zones, relative abundance
+                                             Kruskal across zones, relative abundance
+                                             Kruskal across zones, relative abundance
+                                  paired Wilcoxon detection frequency <=200 vs >200 m
+                                  paired Wilcoxon detection frequency <=200 vs >200 m
+                                  paired Wilcoxon detection frequency <=200 vs >200 m
+                                         Kruskal across zones, sample median ESD (PA)
+                                Spearman weighted geometric-mean ESD ~ log10(depth+1)
+                                Spearman weighted geometric-mean ESD ~ log10(depth+1)
+                                    Spearman core relative abundance ~ log10(depth+1)
+                                    Spearman core relative abundance ~ log10(depth+1)
+                          Spearman PA median ESD of detected species ~ log10(depth+1)
+                          Spearman PA median ESD of detected species ~ log10(depth+1)
+                           Spearman PA gmean ESD of detected species ~ log10(depth+1)
+                           Spearman PA gmean ESD of detected species ~ log10(depth+1)
+                             Spearman PA min ESD of detected species ~ log10(depth+1)
+                             Spearman PA min ESD of detected species ~ log10(depth+1)
+                             Spearman PA max ESD of detected species ~ log10(depth+1)
+                             Spearman PA max ESD of detected species ~ log10(depth+1)
+                              Spearman PA CV ESD of detected species ~ log10(depth+1)
+                              Spearman PA CV ESD of detected species ~ log10(depth+1)
+         Spearman PA geometric-mean ESD of the core species detected ~ log10(depth+1)
+         Spearman PA geometric-mean ESD of the core species detected ~ log10(depth+1)
+ Spearman PA geometric-mean ESD of the intermediate species detected ~ log10(depth+1)
+ Spearman PA geometric-mean ESD of the intermediate species detected ~ log10(depth+1)
+    Spearman PA geometric-mean ESD of the satellite species detected ~ log10(depth+1)
+    Spearman PA geometric-mean ESD of the satellite species detected ~ log10(depth+1)
+                                    Kruskal across zones, weighted geometric-mean ESD
+                                                          Kruskal species ESD ~ class
+                                                     Spearman species ESD ~ occupancy
+                        Spearman species ESD ~ retention (occupancy >200 m / <=200 m)
+            group  n estimate        P
+      all species 59   0.9378 7.18e-28
+             core 53       NA 1.46e-03
+     intermediate 53       NA 2.43e-02
+        satellite 53       NA 3.12e-01
+             core 53       NA 4.43e-03
+     intermediate 53       NA 5.42e-03
+        satellite 53       NA 3.85e-01
+             core  6       NA 9.75e-02
+     intermediate 27       NA 1.45e-05
+        satellite 26       NA 7.38e-02
+              all 53       NA 5.89e-01
+          <=200 m 28   0.6579 1.42e-04
+       all depths 53   0.0318 8.21e-01
+          <=200 m 28   0.6190 4.46e-04
+       all depths 53   0.3879 4.11e-03
+          <=200 m 28   0.1671 3.95e-01
+       all depths 53  -0.0532 7.05e-01
+          <=200 m 28   0.4810 9.56e-03
+       all depths 53   0.1180 4.00e-01
+          <=200 m 28   0.3810 4.55e-02
+       all depths 53   0.1982 1.55e-01
+          <=200 m 28       NA       NA
+       all depths 53  -0.1525 2.76e-01
+          <=200 m 28   0.0445 8.22e-01
+       all depths 53   0.2042 1.42e-01
+          <=200 m 28       NA       NA
+       all depths 53   0.0471 7.38e-01
+          <=200 m 28   0.4733 1.10e-02
+       all depths 53  -0.0394 7.79e-01
+          <=200 m 19  -0.0419 8.65e-01
+       all depths 31   0.0276 8.83e-01
+              all 53       NA 1.59e-02
+ species with ESD 57       NA 9.36e-01
+ species with ESD 57   0.0340 8.02e-01
+ species with ESD 54   0.0959 4.90e-01
+core         proportion of species by zone: SRF 0.245; EPI 0.318; MESO 0.447; BAT 0.434; ABY 0.328 | RA (%) by zone: SRF 65.8; EPI 84.0; MESO 67.2; BAT 93.7; ABY 85.8
+intermediate proportion of species by zone: SRF 0.681; EPI 0.630; MESO 0.514; BAT 0.529; ABY 0.645 | RA (%) by zone: SRF 34.0; EPI 15.8; MESO 32.8; BAT 6.3; ABY 13.9
+satellite    proportion of species by zone: SRF 0.074; EPI 0.052; MESO 0.040; BAT 0.036; ABY 0.027 | RA (%) by zone: SRF 0.2; EPI 0.2; MESO 0.0; BAT 0.0; ABY 0.2
+core         detection frequency <=200 1.000, >200 0.927
+intermediate detection frequency <=200 0.538, >200 0.347
+satellite    detection frequency <=200 0.054, >200 0.023
+species per sample, <=200 vs >200 m: core 6.0 vs 5.6 (diff 0.4); intermediate 14.5 vs 9.4 (diff 5.2); satellite 1.4 vs 0.6 (diff 0.8)
+species pool by occupancy class (detected in <=200 m and/or >200 m samples):
+              
+               both only <=200 m only >200 m
+  core            6            0           0
+  intermediate   27            0           0
+  satellite       5           17           4
+median ESD by class (species with ESD): core 46.8 intermediate 47.2 satellite 49.6 
+species without ESD: Aristerostoma sp. ATCC 50986 (intermediate); Gymnodinioides sp. JCC-2008 (satellite)
+weighted ESD, mean by zone: SRF 48.6 EPI 60.5 MESO 54.6 BAT 60.2 ABY 48.8 

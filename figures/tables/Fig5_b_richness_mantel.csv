@@ -1,0 +1,3 @@
+"panel","group","component","rho","P_one_sided","n_pairs","note"
+"b","all","beta.jne",0.94309739445848,1e-04,1378,"Spearman Mantel of pairwise component vs |delta S|; P is one-sided (positive association), NPERM permutations"
+"b","all","beta.jtu",-0.532823664954064,1,1378,"Spearman Mantel of pairwise component vs |delta S|; P is one-sided (positive association), NPERM permutations"

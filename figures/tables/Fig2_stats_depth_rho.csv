@@ -1,0 +1,19 @@
+"panel","group","metric","scope","n","rho","p"
+"d","Aloricate","Relative abundance","All depths",53,-0.0229936782872311,0.870182695066068
+"d","Aloricate","Species richness","All depths",53,-0.314762451426598,0.021701447811544
+"d","Hyaline","Relative abundance","All depths",53,0.0575044010592792,0.682543654630544
+"d","Hyaline","Species richness","All depths",53,-0.314581955647557,0.0217809906984663
+"d","Agglutinated","Relative abundance","All depths",53,-0.486014059327368,0.000224802055971522
+"d","Agglutinated","Species richness","All depths",53,-0.466343426395555,0.000432270279297309
+"d","Aloricate","Relative abundance","≤200 m",28,0.188537586211249,0.336644520600625
+"d","Aloricate","Species richness","≤200 m",28,0.104370189667791,0.597122566049261
+"d","Hyaline","Relative abundance","≤200 m",28,-0.183285072812402,0.350521774497357
+"d","Hyaline","Species richness","≤200 m",28,-0.550383937667472,0.00240818355025503
+"d","Agglutinated","Relative abundance","≤200 m",28,-0.383814980243777,0.0437647370559578
+"d","Agglutinated","Species richness","≤200 m",28,-0.428551511297481,0.0228856319391198
+"d","Aloricate","Relative abundance",">200 m",25,0.0143499268118912,0.945722276682937
+"d","Aloricate","Species richness",">200 m",25,0.248490937060739,0.231016375749358
+"d","Hyaline","Relative abundance",">200 m",25,-0.0120229116532061,0.954514304369153
+"d","Hyaline","Species richness",">200 m",25,0.355148671074552,0.0814839528578982
+"d","Agglutinated","Relative abundance",">200 m",25,0.175247527667737,0.402092286376479
+"d","Agglutinated","Species richness",">200 m",25,0.232537653892639,0.263318158287588

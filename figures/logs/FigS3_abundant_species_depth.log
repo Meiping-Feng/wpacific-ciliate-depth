@@ -1,0 +1,40 @@
+  figure: FigS3_abundant_species_depth (7.2 x 4.4 in)
+shown: 12 species, 95.92% of reads; core numbers: 1 Salpingella acuminata; 2 Strombidium basimorphum; 3 Amphorellopsis acuta; 4 Pseudoamphisiella lacazei; 5 Strombidium sp. SNB99-2; 6 Parastrombidinopsis minima
+core species not among the twelve:  
+        set                          sp  n    rho     lo     hi       BH   sig
+ All depths       Salpingella acuminata 53 -0.080 -0.350  0.203 0.715000 FALSE
+ All depths     Strombidium basimorphum 53 -0.066 -0.338  0.216 0.768000 FALSE
+ All depths        Amphorellopsis acuta 53  0.204 -0.078  0.456 0.351000 FALSE
+ All depths   Pseudoamphisiella lacazei 53 -0.094 -0.363  0.189 0.673000 FALSE
+ All depths     Strombidium sp. SNB99-2 53 -0.259 -0.501  0.020 0.225000 FALSE
+ All depths        Eutintinnus pectinis 53 -0.333 -0.559 -0.061 0.078900 FALSE
+ All depths       Strombidinopsis batos 53 -0.340 -0.565 -0.069 0.078900 FALSE
+ All depths  Pelagostrobilidium neptuni 53 -0.560 -0.725 -0.334 0.000776  TRUE
+ All depths  Parastrombidinopsis minima 53 -0.376 -0.592 -0.110 0.045800  TRUE
+ All depths            Rhabdonella hebe 53 -0.335 -0.561 -0.063 0.078900 FALSE
+ All depths Pseudotontonia simplicidens 53 -0.242 -0.487  0.039 0.242000 FALSE
+ All depths     Codonellopsis nipponica 53 -0.433 -0.635 -0.177 0.035300  TRUE
+     ≤200 m       Salpingella acuminata 28  0.230 -0.168  0.564 0.410000 FALSE
+     ≤200 m     Strombidium basimorphum 28  0.108 -0.287  0.471 0.671000 FALSE
+     ≤200 m        Amphorellopsis acuta 28 -0.602 -0.800 -0.284 0.009740  TRUE
+     ≤200 m   Pseudoamphisiella lacazei 28  0.418  0.042  0.691 0.115000 FALSE
+     ≤200 m     Strombidium sp. SNB99-2 28  0.131 -0.265  0.490 0.632000 FALSE
+     ≤200 m        Eutintinnus pectinis 28 -0.584 -0.790 -0.259 0.012200  TRUE
+     ≤200 m       Strombidinopsis batos 28 -0.538 -0.764 -0.195 0.029000  TRUE
+     ≤200 m  Pelagostrobilidium neptuni 28 -0.427 -0.696 -0.053 0.115000 FALSE
+     ≤200 m  Parastrombidinopsis minima 28 -0.209 -0.548  0.189 0.449000 FALSE
+     ≤200 m            Rhabdonella hebe 28 -0.611 -0.805 -0.297 0.009740  TRUE
+     ≤200 m Pseudotontonia simplicidens 28 -0.086 -0.454  0.307 0.702000 FALSE
+     ≤200 m     Codonellopsis nipponica 28 -0.453 -0.712 -0.084 0.107000 FALSE
+     >200 m       Salpingella acuminata 25 -0.140 -0.516  0.282 0.923000 FALSE
+     >200 m     Strombidium basimorphum 25  0.095 -0.323  0.482 0.979000 FALSE
+     >200 m        Amphorellopsis acuta 25  0.374 -0.037  0.677 0.693000 FALSE
+     >200 m   Pseudoamphisiella lacazei 25  0.177 -0.247  0.543 0.891000 FALSE
+     >200 m     Strombidium sp. SNB99-2 25  0.050 -0.363  0.446 0.979000 FALSE
+     >200 m        Eutintinnus pectinis 25 -0.065 -0.458  0.350 0.979000 FALSE
+     >200 m       Strombidinopsis batos 25  0.241 -0.182  0.589 0.693000 FALSE
+     >200 m  Pelagostrobilidium neptuni 25 -0.047 -0.444  0.366 0.979000 FALSE
+     >200 m  Parastrombidinopsis minima 25  0.068 -0.347  0.461 0.979000 FALSE
+     >200 m            Rhabdonella hebe 25  0.291 -0.130  0.623 0.693000 FALSE
+     >200 m Pseudotontonia simplicidens 25  0.252 -0.171  0.597 0.693000 FALSE
+     >200 m     Codonellopsis nipponica 25  0.299 -0.121  0.628 0.693000 FALSE

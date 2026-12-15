@@ -1,0 +1,21 @@
+"test","group","stratum","n","n_species","rho","OR","OR_lo","OR_hi","P"
+"panel b: SES within-group null, stratum pool","all","le200",28,NA,0.38370993,NA,NA,NA,0.043827309
+"panel c: y ~ zt * zd + grp * zd + (1 | species)","all","le200",28,54,NA,1.2252422,1.0577159,1.4193021,0.0067695989
+"panel c: y ~ zt * zd + (1 | species)","aloricate","le200",28,35,NA,1.2161884,1.0184968,1.4522522,0.030582646
+"panel c: y ~ zt * zd + (1 | species)","tintinnid","le200",28,19,NA,1.2570923,0.97598031,1.6191731,0.076444406
+"Spearman rho with depth, Rao Q of ESD, observed","all","whole",53,NA,-0.27406525,NA,NA,NA,0.047049795
+"Spearman rho with depth, Rao Q of ESD, SES (null model)","all","whole",53,NA,-0.11452387,NA,NA,NA,0.41418155
+"Spearman rho with depth, Rao Q of ESD, observed","aloricate","whole",51,NA,-0.333886,NA,NA,NA,0.016644395
+"Spearman rho with depth, Rao Q of ESD, SES (null model)","aloricate","whole",51,NA,-0.10236087,NA,NA,NA,0.47475666
+"Spearman rho with depth, Rao Q of ESD, observed","tintinnid","whole",51,NA,-0.24275361,NA,NA,NA,0.086087417
+"Spearman rho with depth, Rao Q of ESD, SES (null model)","tintinnid","whole",51,NA,0.15515181,NA,NA,NA,0.27697657
+"Spearman rho with depth, Rao Q of ESD, observed","hyaline","whole",51,NA,-0.22270183,NA,NA,NA,0.11623389
+"Spearman rho with depth, Rao Q of ESD, SES (null model)","hyaline","whole",51,NA,-0.044504073,NA,NA,NA,0.75648709
+"Spearman rho with depth, Rao Q of ESD, observed","all","le200",28,NA,-0.18217928,NA,NA,NA,0.35348616
+"Spearman rho with depth, Rao Q of ESD, SES (null model)","all","le200",28,NA,0.068282674,NA,NA,NA,0.72990793
+"Spearman rho with depth, Rao Q of ESD, observed","aloricate","le200",28,NA,-0.10670896,NA,NA,NA,0.5888838
+"Spearman rho with depth, Rao Q of ESD, SES (null model)","aloricate","le200",28,NA,0.058330544,NA,NA,NA,0.76811997
+"Spearman rho with depth, Rao Q of ESD, observed","tintinnid","le200",28,NA,-0.65656417,NA,NA,NA,0.00014794413
+"Spearman rho with depth, Rao Q of ESD, SES (null model)","tintinnid","le200",28,NA,0.063859505,NA,NA,NA,0.74681925
+"Spearman rho with depth, Rao Q of ESD, observed","hyaline","le200",28,NA,-0.65241745,NA,NA,NA,0.00016829797
+"Spearman rho with depth, Rao Q of ESD, SES (null model)","hyaline","le200",28,NA,0.23912758,NA,NA,NA,0.22037553

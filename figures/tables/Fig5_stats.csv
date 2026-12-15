@@ -1,0 +1,49 @@
+"panel","layer","scope","group","component","term","R2","P","thr95","n_samples","n_species"
+"S3 only","tax","zone","all","jac","zone5 (alone), all samples",0.125685832096238,2e-04,0.0934085867242913,53,59
+"c","tax","zone","all","jtu","zone5 (alone), all samples",0.058172634507535,0.8046,0.113670352634794,53,59
+"c","tax","zone","all","jne","zone5 (alone), all samples",0.210303580415273,0.0014,0.137273819448624,53,59
+"S3 only","esd_tree","zone","all","jac","zone5 (alone), all samples",0.142515479203742,0.0051,0.110747061659087,53,57
+"d","esd_tree","zone","all","jtu","zone5 (alone), all samples",0.0352581579020597,0.7852,0.166216302235363,53,57
+"d","esd_tree","zone","all","jne","zone5 (alone), all samples",0.178701858306742,0.0057,0.131785135644568,53,57
+"S3 only","tax","zone","aloricate","jac","zone5 (alone), all samples",0.105238712324612,0.0086,0.0942337044270431,53,40
+"c","tax","zone","aloricate","jtu","zone5 (alone), all samples",0.0657911074072957,0.6672,0.121120974812717,53,40
+"c","tax","zone","aloricate","jne","zone5 (alone), all samples",0.157915255878469,0.0183,0.137977066675444,53,40
+"S3 only","esd_tree","zone","aloricate","jac","zone5 (alone), all samples",0.0992213806340478,0.1476,0.117104866230628,53,38
+"d","esd_tree","zone","aloricate","jtu","zone5 (alone), all samples",-0.00453757551293318,0.9133,0.184355618679673,53,38
+"d","esd_tree","zone","aloricate","jne","zone5 (alone), all samples",0.130185761209886,0.0465,0.128364522416656,53,38
+"S3 only","tax","zone","tintinnid","jac","zone5 (alone), all samples",0.15849554443157,1e-04,0.101894357656046,53,19
+"c","tax","zone","tintinnid","jtu","zone5 (alone), all samples",0.0997947297686768,0.2784,0.146721822678398,53,19
+"c","tax","zone","tintinnid","jne","zone5 (alone), all samples",0.196395569925584,0.002,0.134141825850406,53,19
+"S3 only","esd_tree","zone","tintinnid","jac","zone5 (alone), all samples",0.231648808754634,1e-04,0.125493736212892,53,19
+"d","esd_tree","zone","tintinnid","jtu","zone5 (alone), all samples",0.0839881215007866,0.4409,0.177739196837539,53,19
+"d","esd_tree","zone","tintinnid","jne","zone5 (alone), all samples",0.264989254683642,2e-04,0.139608177428935,53,19
+"S3 only","tax","zone","hyaline","jac","zone5 (alone), all samples",0.18985895435756,1e-04,0.114995837813098,53,8
+"c","tax","zone","hyaline","jtu","zone5 (alone), all samples",0.0106509223205812,0.8191,0.205133643867935,53,8
+"c","tax","zone","hyaline","jne","zone5 (alone), all samples",0.252121735942314,1e-04,0.133800976020135,53,8
+"S3 only","esd_tree","zone","hyaline","jac","zone5 (alone), all samples",0.244183802697655,1e-04,0.127084262334479,53,8
+"d","esd_tree","zone","hyaline","jtu","zone5 (alone), all samples",0.0219138112045681,0.7203,0.240071986436041,53,8
+"d","esd_tree","zone","hyaline","jne","zone5 (alone), all samples",0.290974640867483,1e-04,0.140235600597444,53,8
+"S3 only","tax","le200","all","jac","log10(depth+1) (alone), <=200 m",0.0927797616900919,1e-04,0.0545757836745394,28,55
+"c","tax","le200","all","jtu","log10(depth+1) (alone), <=200 m",0.122523580642022,0.0011,0.0710554177396557,28,55
+"c","tax","le200","all","jne","log10(depth+1) (alone), <=200 m",0.0494698103081567,0.2393,0.0921602074344122,28,55
+"S3 only","esd_tree","le200","all","jac","log10(depth+1) (alone), <=200 m",0.196947410867291,4e-04,0.0784769271191132,28,54
+"d","esd_tree","le200","all","jtu","log10(depth+1) (alone), <=200 m",0.241339547850091,0.001,0.119529385109846,28,54
+"d","esd_tree","le200","all","jne","log10(depth+1) (alone), <=200 m",0.181985357206792,0.0026,0.0938431952001857,28,54
+"S3 only","tax","le200","aloricate","jac","log10(depth+1) (alone), <=200 m",0.079354728511608,0.0035,0.0569392180028728,28,36
+"c","tax","le200","aloricate","jtu","log10(depth+1) (alone), <=200 m",0.140164869916019,5e-04,0.0727168821541911,28,36
+"c","tax","le200","aloricate","jne","log10(depth+1) (alone), <=200 m",-0.0104921067088766,0.9956,0.0863954667811257,28,36
+"S3 only","esd_tree","le200","aloricate","jac","log10(depth+1) (alone), <=200 m",0.0949949818518435,0.0288,0.0818424237919989,28,35
+"d","esd_tree","le200","aloricate","jtu","log10(depth+1) (alone), <=200 m",0.200537347472358,0.0092,0.130286710597583,28,35
+"d","esd_tree","le200","aloricate","jne","log10(depth+1) (alone), <=200 m",0.0590174055625989,0.161,0.0915687406978025,28,35
+"S3 only","tax","le200","tintinnid","jac","log10(depth+1) (alone), <=200 m",0.115202465625313,0.0012,0.0634137163075981,28,19
+"c","tax","le200","tintinnid","jtu","log10(depth+1) (alone), <=200 m",0.0434660868459701,0.4444,0.113295321709669,28,19
+"c","tax","le200","tintinnid","jne","log10(depth+1) (alone), <=200 m",0.152412177134546,0.0105,0.100681818820695,28,19
+"S3 only","esd_tree","le200","tintinnid","jac","log10(depth+1) (alone), <=200 m",0.25129180839126,4e-04,0.0949459762847096,28,19
+"d","esd_tree","le200","tintinnid","jtu","log10(depth+1) (alone), <=200 m",0.0253560054324479,0.56,0.160568770670877,28,19
+"d","esd_tree","le200","tintinnid","jne","log10(depth+1) (alone), <=200 m",0.285467962957438,5e-04,0.108839448654983,28,19
+"S3 only","tax","le200","hyaline","jac","log10(depth+1) (alone), <=200 m",0.201163957619285,1e-04,0.0805078119109637,28,8
+"c","tax","le200","hyaline","jtu","log10(depth+1) (alone), <=200 m",0.0630864875464044,0.3382,0.191220122961634,28,8
+"c","tax","le200","hyaline","jne","log10(depth+1) (alone), <=200 m",0.237119813120347,9e-04,0.101954190284998,28,8
+"S3 only","esd_tree","le200","hyaline","jac","log10(depth+1) (alone), <=200 m",0.269019396720312,1e-04,0.0948136455322143,28,8
+"d","esd_tree","le200","hyaline","jtu","log10(depth+1) (alone), <=200 m",0.0392631226772357,0.447,0.23785925102385,28,8
+"d","esd_tree","le200","hyaline","jne","log10(depth+1) (alone), <=200 m",0.305130950663247,2e-04,0.108687694734073,28,8

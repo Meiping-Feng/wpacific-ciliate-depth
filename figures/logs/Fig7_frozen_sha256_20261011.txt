@@ -1,0 +1,16 @@
+# Fig. 7 (renamed 2026-10-11 from Fig6_tintinnid_lod; Fig6_stats.csv -> Fig7_stats.csv) frozen 2026-10-11: v6 layout approved by author; formal run with pdf = TRUE (no FIG7_PREVIEW). Stats computed in-script -> figures/tables/Fig7_stats.csv. Previous outputs: Code/_legacy/Fig6_before_20261011_final/
+67a9d755da800b4a369409ee404353c73f20eae46bf6f75ab715de6e478e0016 *figures/Fig7_tintinnid_lod.png
+b0b7acfe9ef10a8119a5a09bc49853d8926f7dae700f75eba106e853fdaa7f92 *figures/Fig7_tintinnid_lod.pdf
+bc411d22d95dc8cf21ea2b9747b7d85312e5d026c81e06dfcee00c97fac69e2b *figures/tables/Fig7_stats.csv
+e3d16e045082f72547f3a1bf5fad3db2b2fea05fe8abe8c854e9c5502c5c2033 *Code/Fig7_tintinnid_lod.R
+4539fa6439059f068ab1448970ec5102b3175fa19f46f151eda113e643e1ad86 *Code/functions.R
+
+# 2026-10-11 A5 rerun (after rename): PNG identical; PDF regenerated, differs only in creation-date metadata; script hashes as of now (Fig5/Fig7 scripts and functions.R changed only in comments during the A4 rename). Current:
+67a9d755da800b4a369409ee404353c73f20eae46bf6f75ab715de6e478e0016 *figures/Fig7_tintinnid_lod.png
+298eb10d4fc80d6c58fe16e165fa7390e83e461559b6399553f821d050f083f2 *figures/Fig7_tintinnid_lod.pdf
+1c06d79efb9e09ede37191d25090ee65aa4d467aa5f15d177d04f33379bfbd2e *Code/Fig7_tintinnid_lod.R
+6bf22b0ea014a5e2ef9dcea00654e48347630e92ddbc90f68ef539909de26ad9 *Code/functions.R
+# 2026-10-22 P1 step 3: comments cleaned (dates, old names, preview switch removed); PNG identical, also in a clean no-cache rerun.
+67a9d755da800b4a369409ee404353c73f20eae46bf6f75ab715de6e478e0016 *figures/Fig7_tintinnid_lod.png
+ce50ce5ea0c806b74c70337410ab7bf3697f422a10599a8eb6d937d650b61429 *figures/Fig7_tintinnid_lod.pdf
+23926252dd0ab8c98ca2b7da09973112c98ad13f46b7ca8408de2b9a7d34e14f *Code/Fig7_tintinnid_lod.R

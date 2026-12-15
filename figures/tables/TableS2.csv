@@ -1,0 +1,118 @@
+"block","distance","group","component","stratum","test","term","n","R2","F","P","P_holm","rho","rho_partial","P_partial"
+"A","tax","all","jac","whole","PERMANOVA","zone5 (alone)",53,0.12568583,1.7250435,2e-04,NA,NA,NA,NA
+"A","tax","all","jac","whole","PERMDISP","zone5 (alone)",53,NA,3.6788858,0.0119,NA,NA,NA,NA
+"B","tax","all","jac","whole","pairwise PERMANOVA","SRF vs EPI",28,0.090444621,2.5853952,4e-04,0.0036,NA,NA,NA
+"B","tax","all","jac","whole","pairwise PERMANOVA","SRF vs MESO",14,0.16528861,2.3762265,0.0036,0.0252,NA,NA,NA
+"B","tax","all","jac","whole","pairwise PERMANOVA","SRF vs BAT",17,0.15288301,2.7071173,2e-04,0.002,NA,NA,NA
+"B","tax","all","jac","whole","pairwise PERMANOVA","SRF vs ABY",15,0.089354551,1.2755888,0.1208,0.529,NA,NA,NA
+"B","tax","all","jac","whole","pairwise PERMANOVA","EPI vs MESO",28,0.064358342,1.7884164,0.0172,0.1032,NA,NA,NA
+"B","tax","all","jac","whole","pairwise PERMANOVA","EPI vs BAT",31,0.06632056,2.0599107,0.0031,0.0248,NA,NA,NA
+"B","tax","all","jac","whole","pairwise PERMANOVA","EPI vs ABY",29,0.046385218,1.3133195,0.1058,0.529,NA,NA,NA
+"B","tax","all","jac","whole","pairwise PERMANOVA","MESO vs BAT",17,0.045440323,0.71405158,0.9483,0.9483,NA,NA,NA
+"B","tax","all","jac","whole","pairwise PERMANOVA","MESO vs ABY",15,0.07757763,1.0933269,0.2992,0.5984,NA,NA,NA
+"B","tax","all","jac","whole","pairwise PERMANOVA","BAT vs ABY",18,0.069652663,1.197878,0.1949,0.5847,NA,NA,NA
+"C","tax","all","jac","whole","PERMANOVA","zone5 (alone), all samples",53,0.12568583,NA,2e-04,NA,NA,NA,NA
+"C","tax","all","jtu","whole","PERMANOVA","zone5 (alone), all samples",53,0.058172635,NA,0.8046,NA,NA,NA,NA
+"C","tax","all","jne","whole","PERMANOVA","zone5 (alone), all samples",53,0.21030358,NA,0.0014,NA,NA,NA,NA
+"C","tax","aloricate","jac","whole","PERMANOVA","zone5 (alone), all samples",53,0.10523871,NA,0.0086,NA,NA,NA,NA
+"C","tax","aloricate","jtu","whole","PERMANOVA","zone5 (alone), all samples",53,0.065791107,NA,0.6672,NA,NA,NA,NA
+"C","tax","aloricate","jne","whole","PERMANOVA","zone5 (alone), all samples",53,0.15791526,NA,0.0183,NA,NA,NA,NA
+"C","tax","tintinnid","jac","whole","PERMANOVA","zone5 (alone), all samples",53,0.15849554,NA,1e-04,NA,NA,NA,NA
+"C","tax","tintinnid","jtu","whole","PERMANOVA","zone5 (alone), all samples",53,0.09979473,NA,0.2784,NA,NA,NA,NA
+"C","tax","tintinnid","jne","whole","PERMANOVA","zone5 (alone), all samples",53,0.19639557,NA,0.002,NA,NA,NA,NA
+"C","tax","hyaline","jac","whole","PERMANOVA","zone5 (alone), all samples",53,0.18985895,NA,1e-04,NA,NA,NA,NA
+"C","tax","hyaline","jtu","whole","PERMANOVA","zone5 (alone), all samples",53,0.010650922,NA,0.8191,NA,NA,NA,NA
+"C","tax","hyaline","jne","whole","PERMANOVA","zone5 (alone), all samples",53,0.25212174,NA,1e-04,NA,NA,NA,NA
+"C","tax","all","jac","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.092779762,NA,1e-04,NA,NA,NA,NA
+"C","tax","all","jtu","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.12252358,NA,0.0011,NA,NA,NA,NA
+"C","tax","all","jne","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.04946981,NA,0.2393,NA,NA,NA,NA
+"C","tax","aloricate","jac","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.079354729,NA,0.0035,NA,NA,NA,NA
+"C","tax","aloricate","jtu","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.14016487,NA,5e-04,NA,NA,NA,NA
+"C","tax","aloricate","jne","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,-0.010492107,NA,0.9956,NA,NA,NA,NA
+"C","tax","tintinnid","jac","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.11520247,NA,0.0012,NA,NA,NA,NA
+"C","tax","tintinnid","jtu","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.043466087,NA,0.4444,NA,NA,NA,NA
+"C","tax","tintinnid","jne","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.15241218,NA,0.0105,NA,NA,NA,NA
+"C","tax","hyaline","jac","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.20116396,NA,1e-04,NA,NA,NA,NA
+"C","tax","hyaline","jtu","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.063086488,NA,0.3382,NA,NA,NA,NA
+"C","tax","hyaline","jne","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.23711981,NA,9e-04,NA,NA,NA,NA
+"C","esd_tree","all","jac","whole","PERMANOVA","zone5 (alone), all samples",53,0.14251548,NA,0.0051,NA,NA,NA,NA
+"C","esd_tree","all","jtu","whole","PERMANOVA","zone5 (alone), all samples",53,0.035258158,NA,0.7852,NA,NA,NA,NA
+"C","esd_tree","all","jne","whole","PERMANOVA","zone5 (alone), all samples",53,0.17870186,NA,0.0057,NA,NA,NA,NA
+"C","esd_tree","aloricate","jac","whole","PERMANOVA","zone5 (alone), all samples",53,0.099221381,NA,0.1476,NA,NA,NA,NA
+"C","esd_tree","aloricate","jtu","whole","PERMANOVA","zone5 (alone), all samples",53,-0.0045375755,NA,0.9133,NA,NA,NA,NA
+"C","esd_tree","aloricate","jne","whole","PERMANOVA","zone5 (alone), all samples",53,0.13018576,NA,0.0465,NA,NA,NA,NA
+"C","esd_tree","tintinnid","jac","whole","PERMANOVA","zone5 (alone), all samples",53,0.23164881,NA,1e-04,NA,NA,NA,NA
+"C","esd_tree","tintinnid","jtu","whole","PERMANOVA","zone5 (alone), all samples",53,0.083988122,NA,0.4409,NA,NA,NA,NA
+"C","esd_tree","tintinnid","jne","whole","PERMANOVA","zone5 (alone), all samples",53,0.26498925,NA,2e-04,NA,NA,NA,NA
+"C","esd_tree","hyaline","jac","whole","PERMANOVA","zone5 (alone), all samples",53,0.2441838,NA,1e-04,NA,NA,NA,NA
+"C","esd_tree","hyaline","jtu","whole","PERMANOVA","zone5 (alone), all samples",53,0.021913811,NA,0.7203,NA,NA,NA,NA
+"C","esd_tree","hyaline","jne","whole","PERMANOVA","zone5 (alone), all samples",53,0.29097464,NA,1e-04,NA,NA,NA,NA
+"C","esd_tree","all","jac","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.19694741,NA,4e-04,NA,NA,NA,NA
+"C","esd_tree","all","jtu","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.24133955,NA,0.001,NA,NA,NA,NA
+"C","esd_tree","all","jne","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.18198536,NA,0.0026,NA,NA,NA,NA
+"C","esd_tree","aloricate","jac","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.094994982,NA,0.0288,NA,NA,NA,NA
+"C","esd_tree","aloricate","jtu","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.20053735,NA,0.0092,NA,NA,NA,NA
+"C","esd_tree","aloricate","jne","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.059017406,NA,0.161,NA,NA,NA,NA
+"C","esd_tree","tintinnid","jac","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.25129181,NA,4e-04,NA,NA,NA,NA
+"C","esd_tree","tintinnid","jtu","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.025356005,NA,0.56,NA,NA,NA,NA
+"C","esd_tree","tintinnid","jne","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.28546796,NA,5e-04,NA,NA,NA,NA
+"C","esd_tree","hyaline","jac","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.2690194,NA,1e-04,NA,NA,NA,NA
+"C","esd_tree","hyaline","jtu","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.039263123,NA,0.447,NA,NA,NA,NA
+"C","esd_tree","hyaline","jne","le200","PERMANOVA","log10(depth+1) (alone), <=200 m",28,0.30513095,NA,2e-04,NA,NA,NA,NA
+"C'","tax","all","jac","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.038557813,0.92239525,0.5744,NA,NA,NA,NA
+"C'","tax","all","jac","whole","PERMDISP","zone5",53,NA,3.6788858,0.0119,NA,NA,NA,NA
+"C'","tax","all","jtu","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.042768134,1.0276163,0.4737,NA,NA,NA,NA
+"C'","tax","all","jtu","whole","PERMDISP","zone5",53,NA,0.74743117,0.5645,NA,NA,NA,NA
+"C'","tax","all","jne","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.032729429,0.77824849,0.5083,NA,NA,NA,NA
+"C'","tax","all","jne","whole","PERMDISP","zone5",53,NA,1.7338191,0.1546,NA,NA,NA,NA
+"C'","tax","aloricate","jac","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.034368665,0.81861398,0.7483,NA,NA,NA,NA
+"C'","tax","aloricate","jac","whole","PERMDISP","zone5",53,NA,2.2518624,0.0731,NA,NA,NA,NA
+"C'","tax","aloricate","jtu","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.034804408,0.82936702,0.5808,NA,NA,NA,NA
+"C'","tax","aloricate","jtu","whole","PERMDISP","zone5",53,NA,1.5027594,0.2165,NA,NA,NA,NA
+"C'","tax","aloricate","jne","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.033735359,0.80300284,0.5202,NA,NA,NA,NA
+"C'","tax","aloricate","jne","whole","PERMDISP","zone5",53,NA,0.36358143,0.8391,NA,NA,NA,NA
+"C'","tax","tintinnid","jac","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.044293032,1.0659541,0.3538,NA,NA,NA,NA
+"C'","tax","tintinnid","jac","whole","PERMDISP","zone5",53,NA,2.212423,0.0826,NA,NA,NA,NA
+"C'","tax","tintinnid","jtu","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.062650344,1.5372683,0.2645,NA,NA,NA,NA
+"C'","tax","tintinnid","jtu","whole","PERMDISP","zone5",53,NA,1.0327162,0.3984,NA,NA,NA,NA
+"C'","tax","tintinnid","jne","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.029351485,0.69549806,0.5781,NA,NA,NA,NA
+"C'","tax","tintinnid","jne","whole","PERMDISP","zone5",53,NA,3.050252,0.0256,NA,NA,NA,NA
+"C'","tax","hyaline","jac","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.034773247,0.82859772,0.5188,NA,NA,NA,NA
+"C'","tax","hyaline","jac","whole","PERMDISP","zone5",53,NA,1.2101456,0.3206,NA,NA,NA,NA
+"C'","tax","hyaline","jtu","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.031287908,0.74286456,0.5015,NA,NA,NA,NA
+"C'","tax","hyaline","jtu","whole","PERMDISP","zone5",53,NA,1.3578526,0.2581,NA,NA,NA,NA
+"C'","tax","hyaline","jne","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.036371398,0.86811678,0.435,NA,NA,NA,NA
+"C'","tax","hyaline","jne","whole","PERMDISP","zone5",53,NA,4.1261301,0.0064,NA,NA,NA,NA
+"C'","esd_tree","all","jac","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.041174566,0.98768241,0.3981,NA,NA,NA,NA
+"C'","esd_tree","all","jac","whole","PERMDISP","zone5",53,NA,4.0029675,0.0083,NA,NA,NA,NA
+"C'","esd_tree","all","jtu","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,-0.04550995,-1.0011658,0.9324,NA,NA,NA,NA
+"C'","esd_tree","all","jtu","whole","PERMDISP","zone5",53,NA,1.3759096,0.2539,NA,NA,NA,NA
+"C'","esd_tree","all","jne","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.069084905,1.7068719,0.154,NA,NA,NA,NA
+"C'","esd_tree","all","jne","whole","PERMDISP","zone5",53,NA,2.0756528,0.0958,NA,NA,NA,NA
+"C'","esd_tree","aloricate","jac","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.030123793,0.71436668,0.64,NA,NA,NA,NA
+"C'","esd_tree","aloricate","jac","whole","PERMDISP","zone5",53,NA,2.4579781,0.0605,NA,NA,NA,NA
+"C'","esd_tree","aloricate","jtu","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,-0.034679586,-0.77089613,0.8903,NA,NA,NA,NA
+"C'","esd_tree","aloricate","jtu","whole","PERMDISP","zone5",53,NA,1.536209,0.2058,NA,NA,NA,NA
+"C'","esd_tree","aloricate","jne","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.049447469,1.1964534,0.2831,NA,NA,NA,NA
+"C'","esd_tree","aloricate","jne","whole","PERMDISP","zone5",53,NA,1.7515898,0.1577,NA,NA,NA,NA
+"C'","esd_tree","tintinnid","jac","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.047811898,1.1548912,0.2805,NA,NA,NA,NA
+"C'","esd_tree","tintinnid","jac","whole","PERMDISP","zone5",53,NA,4.2020409,0.0053,NA,NA,NA,NA
+"C'","esd_tree","tintinnid","jtu","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.074226163,1.8440808,0.2224,NA,NA,NA,NA
+"C'","esd_tree","tintinnid","jtu","whole","PERMDISP","zone5",53,NA,1.1430456,0.3411,NA,NA,NA,NA
+"C'","esd_tree","tintinnid","jne","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.038981802,0.9329495,0.381,NA,NA,NA,NA
+"C'","esd_tree","tintinnid","jne","whole","PERMDISP","zone5",53,NA,8.7532012,1e-04,NA,NA,NA,NA
+"C'","esd_tree","hyaline","jac","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.041891844,1.0056405,0.3646,NA,NA,NA,NA
+"C'","esd_tree","hyaline","jac","whole","PERMDISP","zone5",53,NA,3.6016803,0.0106,NA,NA,NA,NA
+"C'","esd_tree","hyaline","jtu","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.06067178,1.485584,0.3374,NA,NA,NA,NA
+"C'","esd_tree","hyaline","jtu","whole","PERMDISP","zone5",53,NA,1.1199054,0.3516,NA,NA,NA,NA
+"C'","esd_tree","hyaline","jne","gt200","PERMANOVA","log10(depth+1) (alone), >200 m",25,0.037258222,0.89010276,0.3992,NA,NA,NA,NA
+"C'","esd_tree","hyaline","jne","whole","PERMDISP","zone5",53,NA,5.8321354,0.0012,NA,NA,NA,NA
+"D","tax","all","jac","whole","Mantel (Spearman)","sqrt(D) vs vertical distance, log10(depth+1); partial: given geographic distance (km)",53,NA,NA,0.1967,NA,0.042912691,0.041265024,0.204
+"D","tax","all","jtu","whole","Mantel (Spearman)","sqrt(D) vs vertical distance, log10(depth+1); partial: given geographic distance (km)",53,NA,NA,0.6739,NA,-0.019729226,-0.018496558,0.6649
+"D","tax","all","jne","whole","Mantel (Spearman)","sqrt(D) vs vertical distance, log10(depth+1); partial: given geographic distance (km)",53,NA,NA,0.1942,NA,0.038589474,0.036475851,0.2031
+"D","tax","all","jac","le200","Mantel (Spearman)","sqrt(D) vs vertical distance, log10(depth+1); partial: given geographic distance (km)",28,NA,NA,0.0326,NA,0.16922951,0.16907776,0.0328
+"D","tax","all","jtu","le200","Mantel (Spearman)","sqrt(D) vs vertical distance, log10(depth+1); partial: given geographic distance (km)",28,NA,NA,0.0012,NA,0.23863624,0.23893164,0.0012
+"D","tax","all","jne","le200","Mantel (Spearman)","sqrt(D) vs vertical distance, log10(depth+1); partial: given geographic distance (km)",28,NA,NA,0.9323,NA,-0.10034633,-0.10073215,0.9336
+"D","tax","all","jac","gt200","Mantel (Spearman)","sqrt(D) vs vertical distance, log10(depth+1); partial: given geographic distance (km)",25,NA,NA,0.6572,NA,-0.046987422,-0.047364345,0.6575
+"D","tax","all","jtu","gt200","Mantel (Spearman)","sqrt(D) vs vertical distance, log10(depth+1); partial: given geographic distance (km)",25,NA,NA,0.7085,NA,-0.042167747,-0.043835062,0.7179
+"D","tax","all","jne","gt200","Mantel (Spearman)","sqrt(D) vs vertical distance, log10(depth+1); partial: given geographic distance (km)",25,NA,NA,0.4546,NA,-0.0032169951,-0.0022620334,0.4493

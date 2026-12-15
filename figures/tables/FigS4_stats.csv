@@ -1,0 +1,18 @@
+"panel","set","subset","model","stratum","rho","OR","OR_lo","OR_hi","p","n","n_species","grp_x_depth_est","grp_x_depth_p","singular"
+"b","main","all","SES within-group null, stratum pool","photic",0.383709926189464,NA,NA,NA,0.0438273092045127,28,NA,NA,NA,NA
+"b","strict","all","SES within-group null, stratum pool","photic",0.317638836593439,NA,NA,NA,0.0995311757368025,28,NA,NA,NA,NA
+"c","main","all","y ~ zt * zd + grp * zd + (1 | species)",NA,NA,1.2252421811572,1.05771588156493,1.41930212890983,0.00676959885425186,NA,54,-0.695876347345765,1.08063572052742e-05,FALSE
+"c","main","aloricate","y ~ zt * zd + (1 | species)",NA,NA,1.21618835251113,1.01849675325719,1.45225215893275,0.0305826461423465,NA,35,NA,NA,FALSE
+"c","main","tintinnid","y ~ zt * zd + (1 | species)",NA,NA,1.25709230112292,0.975980307802576,1.61917309284706,0.0764444059625176,NA,19,NA,NA,FALSE
+"c","strict","all","y ~ zt * zd + grp * zd + (1 | species)",NA,NA,1.20137309727955,1.01045203530063,1.42836796645933,0.0377353837431949,NA,42,-0.458948487748255,0.00871286795627423,FALSE
+"c","strict","aloricate","y ~ zt * zd + (1 | species)",NA,NA,1.15746864633596,0.928785336720566,1.44245781482861,0.192871417862123,NA,25,NA,NA,FALSE
+"c","strict","tintinnid","y ~ zt * zd + (1 | species)",NA,NA,1.2849470614276,0.985027646613703,1.67618539068167,0.0644972650620781,NA,17,NA,NA,FALSE
+"a","main","all",NA,"whole",0.117958781933968,NA,NA,NA,0.40022569079297,NA,NA,NA,NA,NA
+"a","main","all",NA,"photic",0.481019648104947,NA,NA,NA,0.00956208600834557,NA,NA,NA,NA,NA
+"a","main","all",NA,"aphotic",-0.0228823157270697,NA,NA,NA,0.913545139444495,NA,NA,NA,NA,NA
+"a","main","aloricate",NA,"whole",0.07655958111881,NA,NA,NA,0.585841218043407,NA,NA,NA,NA,NA
+"a","main","aloricate",NA,"photic",0.338648890188828,NA,NA,NA,0.0779392636658643,NA,NA,NA,NA,NA
+"a","main","aloricate",NA,"aphotic",0.039559257697646,NA,NA,NA,0.851078174398736,NA,NA,NA,NA,NA
+"a","main","tintinnid",NA,"whole",0.0232586920891144,NA,NA,NA,0.868699587342759,NA,NA,NA,NA,NA
+"a","main","tintinnid",NA,"photic",0.433253420238725,NA,NA,NA,0.0212744883324934,NA,NA,NA,NA,NA
+"a","main","tintinnid",NA,"aphotic",-0.299445797403645,NA,NA,NA,0.145893847289105,NA,NA,NA,NA,NA

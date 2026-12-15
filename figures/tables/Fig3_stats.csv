@@ -1,0 +1,36 @@
+"panel","test","group","n","estimate","P"
+"a","Spearman log10 mean RA ~ occupancy","all species",59,0.937822961348678,7.17599243533721e-28
+"b","Kruskal across zones, proportion of species","core",53,NA,0.00145792618748674
+"b","Kruskal across zones, proportion of species","intermediate",53,NA,0.0242699759959519
+"b","Kruskal across zones, proportion of species","satellite",53,NA,0.312315570937293
+"c","Kruskal across zones, relative abundance","core",53,NA,0.00442621527222415
+"c","Kruskal across zones, relative abundance","intermediate",53,NA,0.00542316364160669
+"c","Kruskal across zones, relative abundance","satellite",53,NA,0.385325426220096
+"d","paired Wilcoxon detection frequency <=200 vs >200 m","core",6,NA,0.0975125381781096
+"d","paired Wilcoxon detection frequency <=200 vs >200 m","intermediate",27,NA,1.44658364192328e-05
+"d","paired Wilcoxon detection frequency <=200 vs >200 m","satellite",26,NA,0.0738499998986023
+"e","Kruskal across zones, sample median ESD (PA)","all",53,NA,0.589237384509196
+"f","Spearman weighted geometric-mean ESD ~ log10(depth+1)","<=200 m",28,0.657946415224008,0.000141660932529924
+"f","Spearman weighted geometric-mean ESD ~ log10(depth+1)","all depths",53,0.0318436177334589,0.820925744683578
+"text","Spearman core relative abundance ~ log10(depth+1)","<=200 m",28,0.61896723684309,0.000445585666687164
+"text","Spearman core relative abundance ~ log10(depth+1)","all depths",53,0.387869548471015,0.00410894944596986
+"text","Spearman PA median ESD of detected species ~ log10(depth+1)","<=200 m",28,0.167108288228085,0.395359126743631
+"text","Spearman PA median ESD of detected species ~ log10(depth+1)","all depths",53,-0.0532363917907909,0.704989509264487
+"text","Spearman PA gmean ESD of detected species ~ log10(depth+1)","<=200 m",28,0.481019648104947,0.00956208600834557
+"text","Spearman PA gmean ESD of detected species ~ log10(depth+1)","all depths",53,0.117958781933968,0.40022569079297
+"text","Spearman PA min ESD of detected species ~ log10(depth+1)","<=200 m",28,0.380984221867028,0.0454757762214358
+"text","Spearman PA min ESD of detected species ~ log10(depth+1)","all depths",53,0.198233815264275,0.154760394225778
+"text","Spearman PA max ESD of detected species ~ log10(depth+1)","<=200 m",28,NA,NA
+"text","Spearman PA max ESD of detected species ~ log10(depth+1)","all depths",53,-0.152478709880913,0.275721584777106
+"text","Spearman PA CV ESD of detected species ~ log10(depth+1)","<=200 m",28,0.0445081398533888,0.822066035243152
+"text","Spearman PA CV ESD of detected species ~ log10(depth+1)","all depths",53,0.204195178181685,0.142479857461992
+"text","Spearman PA geometric-mean ESD of the core species detected ~ log10(depth+1)","<=200 m",28,NA,NA
+"text","Spearman PA geometric-mean ESD of the core species detected ~ log10(depth+1)","all depths",53,0.047134129807791,0.737515178493067
+"text","Spearman PA geometric-mean ESD of the intermediate species detected ~ log10(depth+1)","<=200 m",28,0.473279102043488,0.0109675922607341
+"text","Spearman PA geometric-mean ESD of the intermediate species detected ~ log10(depth+1)","all depths",53,-0.039400415342795,0.779394373269653
+"text","Spearman PA geometric-mean ESD of the satellite species detected ~ log10(depth+1)","<=200 m",19,-0.0418937429276564,0.864784196723253
+"text","Spearman PA geometric-mean ESD of the satellite species detected ~ log10(depth+1)","all depths",31,0.0276456729561711,0.882637026628887
+"text","Kruskal across zones, weighted geometric-mean ESD","all",53,NA,0.0159280148045443
+"text","Kruskal species ESD ~ class","species with ESD",57,NA,0.935759196610837
+"text","Spearman species ESD ~ occupancy","species with ESD",57,0.033960415853871,0.801978418898874
+"text","Spearman species ESD ~ retention (occupancy >200 m / <=200 m)","species with ESD",54,0.0958664755059899,0.490459100286304

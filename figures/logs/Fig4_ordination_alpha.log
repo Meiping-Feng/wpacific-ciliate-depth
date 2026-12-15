@@ -1,0 +1,118 @@
+  figure: Fig4_ordination_alpha (7.2 x 5.4 in)
+species with ESD per group: ALL=57, aloricate=38, loricate=19, hyaline=8 
+a  PCoA1 14.4%, PCoA2 8.8%
+a  PERMANOVA zone R2 = 0.126 (P = 0.0002); PERMDISP P = 0.0119
+a  PCoA1 vs depth rho = -0.42 (P = 0.00188); PCoA2 rho = -0.08 (P = 0.591)
+a  PCoA1 median by zone: SRF 0.152 EPI 0.080 MESO -0.217 BAT -0.191 ABY 0.109 
+a  pairwise PERMANOVA (Holm):
+ zone1 zone2  n     R2     F      P P_holm
+   SRF   EPI 28 0.0904 2.585 0.0004 0.0036
+   SRF  MESO 14 0.1653 2.376 0.0036 0.0252
+   SRF   BAT 17 0.1529 2.707 0.0002 0.0020
+   SRF   ABY 15 0.0894 1.276 0.1208 0.5290
+   EPI  MESO 28 0.0644 1.788 0.0172 0.1032
+   EPI   BAT 31 0.0663 2.060 0.0031 0.0248
+   EPI   ABY 29 0.0464 1.313 0.1058 0.5290
+  MESO   BAT 17 0.0454 0.714 0.9483 0.9483
+  MESO   ABY 15 0.0776 1.093 0.2992 0.5984
+   BAT   ABY 18 0.0697 1.198 0.1949 0.5847
+b  all species, mean by zone:
+     shannon_H RaoQ_ESD invsimpson
+SRF      1.858   0.1627       5.19
+EPI      1.447   0.1512       3.74
+MESO     0.896   0.1320       2.35
+BAT      0.779   0.0932       2.07
+ABY      1.274   0.1161       3.40
+c  Spearman rho with depth:
+ range     group     metric     est     lo        hi        p n_used
+   all       ALL  shannon_H -0.4478 -0.645 -0.194061 0.000773     53
+   all       ALL   RaoQ_ESD -0.2741 -0.513  0.004126 0.047050     53
+   all       ALL invsimpson -0.4200 -0.625 -0.160887 0.001743     53
+   all aloricate  shannon_H -0.4874 -0.677 -0.236790 0.000286     51
+   all aloricate   RaoQ_ESD -0.3339 -0.564 -0.055872 0.016644     51
+   all aloricate invsimpson -0.4693 -0.664 -0.214519 0.000513     51
+   all  loricate  shannon_H -0.3417 -0.570 -0.064657 0.014125     51
+   all  loricate   RaoQ_ESD -0.2428 -0.492  0.043539 0.086087     51
+   all  loricate invsimpson -0.3182 -0.552 -0.038407 0.022853     51
+   all   hyaline  shannon_H -0.2676 -0.512  0.016971 0.057623     51
+   all   hyaline   RaoQ_ESD -0.2227 -0.476  0.064678 0.116234     51
+   all   hyaline invsimpson -0.2582 -0.505  0.027103 0.067370     51
+ le200       ALL  shannon_H -0.4946 -0.738 -0.137619 0.007465     28
+ le200       ALL   RaoQ_ESD -0.1822 -0.528  0.215901 0.353486     28
+ le200       ALL invsimpson -0.4860 -0.733 -0.126534 0.008741     28
+ le200 aloricate  shannon_H -0.3826 -0.668  0.000482 0.044490     28
+ le200 aloricate   RaoQ_ESD -0.1067 -0.470  0.288081 0.588884     28
+ le200 aloricate invsimpson -0.3541 -0.649  0.033418 0.064475     28
+ le200  loricate  shannon_H -0.6408 -0.822 -0.341644 0.000239     28
+ le200  loricate   RaoQ_ESD -0.6566 -0.831 -0.365450 0.000148     28
+ le200  loricate invsimpson -0.6458 -0.825 -0.349120 0.000206     28
+ le200   hyaline  shannon_H -0.7179 -0.864 -0.461946 0.000017     28
+ le200   hyaline   RaoQ_ESD -0.6524 -0.828 -0.359148 0.000168     28
+ le200   hyaline invsimpson -0.6961 -0.852 -0.426899 0.000039     28
+ gt200       ALL  shannon_H  0.1423 -0.279  0.517951 0.497320     25
+ gt200       ALL   RaoQ_ESD -0.0516 -0.448  0.361490 0.806557     25
+ gt200       ALL invsimpson  0.1144 -0.305  0.496870 0.586053     25
+ gt200 aloricate  shannon_H  0.2879 -0.154  0.633648 0.182834     23
+ gt200 aloricate   RaoQ_ESD  0.2144 -0.229  0.584348 0.325840     23
+ gt200 aloricate invsimpson  0.3202 -0.119  0.654503 0.136301     23
+ gt200  loricate  shannon_H  0.0135 -0.412  0.433910 0.951334     23
+ gt200  loricate   RaoQ_ESD -0.0220 -0.441  0.404702 0.920767     23
+ gt200  loricate invsimpson -0.0115 -0.432  0.413433 0.958537     23
+ gt200   hyaline  shannon_H  0.0130 -0.412  0.433505 0.953134     23
+ gt200   hyaline   RaoQ_ESD -0.0150 -0.435  0.410531 0.945934     23
+ gt200   hyaline invsimpson -0.0299 -0.447  0.397998 0.892097     23
+b  pairwise Wilcoxon (Holm) and letters:
+$shannon_H
+$shannon_H$p
+   SRF-EPI   SRF-MESO   EPI-MESO    SRF-BAT    EPI-BAT   MESO-BAT    SRF-ABY 
+0.56317016 0.08857809 0.49441742 0.01953928 0.07943680 1.00000000 0.56317016 
+   EPI-ABY   MESO-ABY    BAT-ABY 
+1.00000000 1.00000000 0.94794095 
+
+$shannon_H$let
+ SRF  EPI MESO  BAT  ABY 
+ "a" "ab" "ab"  "b" "ab" 
+
+
+$RaoQ_ESD
+$RaoQ_ESD$p
+  SRF-EPI  SRF-MESO  EPI-MESO   SRF-BAT   EPI-BAT  MESO-BAT   SRF-ABY   EPI-ABY 
+1.0000000 1.0000000 1.0000000 1.0000000 0.6538278 1.0000000 1.0000000 1.0000000 
+ MESO-ABY   BAT-ABY 
+1.0000000 1.0000000 
+
+$RaoQ_ESD$let
+ SRF  EPI MESO  BAT  ABY 
+ "a"  "a"  "a"  "a"  "a" 
+
+
+c  Kruskal-Wallis across 5 zones:
+     group     metric  chi2 df       p n_used
+       ALL  shannon_H 13.66  4 0.00847     53
+       ALL   RaoQ_ESD  4.35  4 0.36051     53
+       ALL invsimpson 11.63  4 0.02030     53
+ aloricate  shannon_H 16.20  4 0.00276     51
+ aloricate   RaoQ_ESD 10.70  4 0.03018     51
+ aloricate invsimpson 15.44  4 0.00387     51
+  loricate  shannon_H 13.11  4 0.01075     51
+  loricate   RaoQ_ESD  8.05  4 0.08973     51
+  loricate invsimpson 12.15  4 0.01627     51
+   hyaline  shannon_H 15.18  4 0.00434     51
+   hyaline   RaoQ_ESD  8.07  4 0.08893     51
+   hyaline invsimpson 13.47  4 0.00919     51
+median by zone (KW groups):
+     shannon_H                                           
+[1,] "ALL shannon_H: 1.930 1.490 0.898 0.736 1.456"      
+[2,] "aloricate shannon_H: 1.697 1.427 0.785 0.805 1.050"
+[3,] "loricate shannon_H: 1.293 0.566 0.327 0.347 0.675" 
+[4,] "hyaline shannon_H: 1.143 0.299 0.310 0.250 0.572"  
+     RaoQ_ESD                                           
+[1,] "ALL RaoQ_ESD: 0.132 0.171 0.094 0.079 0.119"      
+[2,] "aloricate RaoQ_ESD: 0.195 0.223 0.101 0.159 0.128"
+[3,] "loricate RaoQ_ESD: 0.093 0.030 0.031 0.024 0.061" 
+[4,] "hyaline RaoQ_ESD: 0.094 0.026 0.030 0.022 0.056"  
+     invsimpson                                           
+[1,] "ALL invsimpson: 4.996 3.656 1.961 1.614 3.461"      
+[2,] "aloricate invsimpson: 3.780 3.345 1.756 1.849 2.540"
+[3,] "loricate invsimpson: 3.062 1.290 1.177 1.171 1.539" 
+[4,] "hyaline invsimpson: 2.709 1.147 1.170 1.130 1.447"  

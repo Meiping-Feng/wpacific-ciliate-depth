@@ -1,0 +1,9 @@
+ccf9ad31bb28fbbf799ab1eb7ce7de443d243b9e132fa388b96f13d35f7c53eb *Fig3_composition.pdf
+b4214a5780ae51de493febae8b4633538fc97b418a073d9363d5c65e2df107d4 *FigS_abundant_species_depth.pdf
+63eba6af4b09126e017eb0e9f18514eb785621d47d0773f29a2203a7dcfd7495 *../../output/SI_v1/FigS3_detection_rankbins.pdf  (unchanged carry-over from the 2026-10-05 record; uses old dominant/abundant terms, see entry)
+
+# 2026-10-11 A5 rerun (after rename): PNG identical; PDF regenerated, differs only in creation-date metadata; script hashes as of now (Fig5/Fig7 scripts and functions.R changed only in comments during the A4 rename). Current:
+e2dbdaa4393ea573601894be5cb257b9cce6d004bf1db462feab31b942b00d67 *figures/Fig3_composition.png
+a05326b5bc052f18c95c22b1e38bf32eadb09d9ee7facc2774dd96bd27ca066e *figures/Fig3_composition.pdf
+8e8424f8d0e04b4142e6f395a9de37bb5a622e3bad4360ded375ef162fc014ae *Code/Fig3_composition.R
+6bf22b0ea014a5e2ef9dcea00654e48347630e92ddbc90f68ef539909de26ad9 *Code/functions.R

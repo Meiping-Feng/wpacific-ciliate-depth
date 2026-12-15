@@ -1,0 +1,26 @@
+  cache: fig6_ncm_nst
+  figure: Fig6_neutral_assembly (7.2 x 6.0 in)
+   layer n_samples n_species       m    R2 R2_lo R2_hi
+  photic        28        55 0.00519 0.699 0.533 0.740
+ aphotic        25        42 0.00175 0.513 0.225 0.696
+       sub group   NST boot_mean boot_sd
+       all   SRF 0.652     0.622  0.0861
+       all   EPI 0.667     0.650  0.0483
+       all   BAT 0.546     0.531  0.0620
+       all   ABY 0.728     0.707  0.0697
+       all  MESO 0.530     0.506  0.1162
+ aloricate   SRF 0.557     0.541  0.0918
+ aloricate   EPI 0.704     0.684  0.0536
+ aloricate   BAT 0.729     0.703  0.0779
+ aloricate   ABY 0.736     0.710  0.0540
+ aloricate  MESO 0.519     0.500  0.1006
+ tintinnid   SRF 0.856     0.826  0.0916
+ tintinnid   EPI 0.648     0.631  0.0697
+ tintinnid   BAT 0.420     0.397  0.0864
+ tintinnid   ABY 0.743     0.691  0.0965
+ tintinnid  MESO 0.492     0.482  0.1073
+NST <=200 m vs >200 m, bootstrap P: all 0.0403; aloricate 0.1801; tintinnid 0.027 
+         position
+layer     above within below
+  photic     16     33     6
+  aphotic    13     25     4

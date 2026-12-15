@@ -1,0 +1,135 @@
+Warning message:
+`geom_errorbarh()` was deprecated in ggplot2 4.0.0.
+ℹ Please use the `orientation` argument of `geom_errorbar()` instead. 
+boundary (singular) fit: see help('isSingular')
+`height` was translated to `width`.
+`height` was translated to `width`.
+  figure: Fig7_tintinnid_lod (7.2 x 6.8 in)
+c  per-sample %R: mean 36.0; zone means SRF 37, EPI 38, MESO 32, BAT 34, ABY 35
+c  %R vs depth, whole   rho = -0.167 (P = 0.2327)
+c  %R vs depth, photic  rho = -0.025 (P = 0.9009)
+c  %R vs depth, aphotic rho = +0.240 (P = 0.2476)
+c  %R Kruskal-Wallis across zones P = 0.5363
+c  per-sample means <=200 m vs >200 m (Wilcoxon):
+ item le200 gt200        p
+   SR  9.18  6.36 0.003194
+   SC  5.71  4.24 0.018107
+    R  3.46  2.12 0.000686
+ pctR 37.76 34.08 0.105316
+a  per-sample share of species in 36-40: Full-depth 0.51, ≤200 m 0.50, >200 m 0.53, SRF 0.45, EPI 0.51, MESO 0.54, BAT 0.58, ABY 0.47; <=200 vs >200 Wilcoxon P = 0.795; zones KW P = 0.512
+text  per-sample species per LOD-SC, <=200 m vs >200 m (Wilcoxon, BH):
+   cls        p    p_BH
+ 20-24 0.364346 0.45543
+ 24-28 0.213516 0.35586
+ 32-36 0.094354 0.18871
+ 36-40 0.000527 0.00527
+ 40-44 0.695495 0.69550
+ 44-48 0.358201 0.45543
+ 48-52 0.004895 0.02447
+ 52-56 0.497179 0.55242
+ 56-60 0.020687 0.06896
+ 68-72 0.048595 0.12149
+b  pooled R and %R by set:
+        set SR SC R pctR
+ Full-depth 19 10 9 47.4
+     ≤200 m 19 10 9 47.4
+     >200 m 16  9 7 43.8
+        SRF 17 10 7 41.2
+        EPI 18  9 9 50.0
+       MESO 14  8 6 42.9
+        BAT 13  8 5 38.5
+        ABY 15  9 6 40.0
+d-f  detection frequency per species (<=200 m, >200 m):
+                        species   cls           f3        shell    le  gt modal
+           Amphorellopsis acuta 36-40         core      Hyaline 100.0 100  TRUE
+        Codonellopsis americana 32-36 intermediate Agglutinated  46.4  24 FALSE
+        Codonellopsis nipponica 56-60 intermediate Agglutinated  82.1  52 FALSE
+            Eutintinnus fraknoi 52-56 intermediate      Hyaline  53.6  44 FALSE
+           Eutintinnus pectinis 24-28 intermediate      Hyaline  92.9  84 FALSE
+              Favella campanula 68-72 intermediate      Hyaline  35.7  12 FALSE
+             Metacylis angulata 44-48 intermediate      Hyaline  39.3  28 FALSE
+               Rhabdonella hebe 48-52 intermediate      Hyaline  92.9  60 FALSE
+          Salpingella acuminata 36-40         core      Hyaline 100.0 100  TRUE
+   Steenstrupiella steenstrupii 36-40 intermediate      Hyaline  39.3  36  TRUE
+           Stenosemella nivalis 20-24    satellite Agglutinated   3.6   0 FALSE
+        Stenosemella ventricosa 36-40 intermediate Agglutinated  32.1  12  TRUE
+          Tintinnidium mucicola 36-40 intermediate Agglutinated  75.0  24  TRUE
+        Tintinnopsis cylindrica 40-44 intermediate Agglutinated  14.3  12 FALSE
+          Tintinnopsis lohmanni 40-44 intermediate Agglutinated  14.3  12 FALSE
+             Tintinnopsis radix 44-48    satellite Agglutinated   3.6   0 FALSE
+ Tintinnopsis sp. 3-QD-07111301 36-40 intermediate Agglutinated  67.9  32  TRUE
+      Tintinnopsis sp. HCB-2005 36-40 intermediate Agglutinated  21.4   4  TRUE
+      Tintinnopsis uruguayensis 24-28    satellite Agglutinated   3.6   0 FALSE
+d  paired Wilcoxon <=200 vs >200 m, intermediates: P = 0.0011
+ zone  n SR SC R pctR minLOD maxLOD width              dominant others
+  SRF  7 17 10 7 41.2   19.5   71.1  51.6 Salpingella acuminata      6
+  EPI 21 18  9 9 50.0   24.2   71.1  46.8 Salpingella acuminata      6
+ MESO  7 14  8 6 42.9   25.0   59.5  34.5 Salpingella acuminata      5
+  BAT 10 13  8 5 38.5   25.0   71.1  46.1 Salpingella acuminata      5
+  ABY  8 15  9 6 40.0   25.0   71.1  46.1  Amphorellopsis acuta      5
+text  mean LOD of detected species by zone (um): SRF 42.7 EPI 41.4 MESO 39.3 BAT 39.1 ABY 41.4 
+text  CWM LOD vs depth, whole   rho = -0.25 (P = 0.069)
+text  CWM LOD vs depth, photic  rho = -0.33 (P = 0.083)
+text  CWM LOD vs depth, aphotic rho = +0.16 (P = 0.457)
+text  per-sample occupancy (class x zone):
+         cls zone  occ n
+20-243 20-24  SRF 0.14 1
+24-283 24-28  SRF 1.00 1
+32-363 32-36  SRF 0.57 1
+36-403 36-40  SRF 1.00 7
+40-443 40-44  SRF 0.43 2
+44-483 44-48  SRF 1.00 1
+48-523 48-52  SRF 1.00 1
+52-563 52-56  SRF 0.86 1
+56-603 56-60  SRF 1.00 1
+68-723 68-72  SRF 0.57 1
+20-244 20-24  EPI 0.00 0
+24-284 24-28  EPI 0.90 2
+32-364 32-36  EPI 0.43 1
+36-404 36-40  EPI 1.00 7
+40-444 40-44  EPI 0.19 2
+44-484 44-48  EPI 0.19 2
+48-524 48-52  EPI 0.90 1
+52-564 52-56  EPI 0.43 1
+56-604 56-60  EPI 0.76 1
+68-724 68-72  EPI 0.29 1
+20-245 20-24 MESO 0.00 0
+24-285 24-28 MESO 0.71 1
+32-365 32-36 MESO 0.43 1
+36-405 36-40 MESO 1.00 6
+40-445 40-44 MESO 0.29 2
+44-485 44-48 MESO 0.14 1
+48-525 48-52 MESO 0.57 1
+52-565 52-56 MESO 0.57 1
+56-605 56-60 MESO 0.29 1
+68-725 68-72 MESO 0.00 0
+20-246 20-24  BAT 0.00 0
+24-286 24-28  BAT 0.90 1
+32-366 32-36  BAT 0.00 0
+36-406 36-40  BAT 1.00 6
+40-446 40-44  BAT 0.10 1
+44-486 44-48  BAT 0.10 1
+48-526 48-52  BAT 0.40 1
+52-566 52-56  BAT 0.30 1
+56-606 56-60  BAT 0.50 1
+68-726 68-72  BAT 0.10 1
+20-247 20-24  ABY 0.00 0
+24-287 24-28  ABY 0.88 1
+32-367 32-36  ABY 0.38 1
+36-407 36-40  ABY 1.00 6
+40-447 40-44  ABY 0.25 2
+44-487 44-48  ABY 0.62 1
+48-527 48-52  ABY 0.88 1
+52-567 52-56  ABY 0.50 1
+56-607 56-60  ABY 0.75 1
+68-727 68-72  ABY 0.25 1
+        group stratum    rho        p  n
+      hyaline   whole -0.112 4.24e-01 53
+ agglutinated   whole -0.528 4.85e-05 53
+      hyaline  photic -0.576 1.33e-03 28
+ agglutinated  photic -0.399 3.56e-02 28
+      hyaline aphotic  0.355 8.12e-02 25
+ agglutinated aphotic  0.256 2.17e-01 25
+f  GLMM type x depth: estimate = -0.52 (P = 0.045)
+text  ESD ~ zones detected: Kruskal-Wallis P = 0.3548; all 5 zones vs fewer: Wilcoxon P = 0.8031
+text  Levins' B ~ ESD: rho = +0.0078 (P = 0.9544, n = 57); species in all five zones: 26 (tintinnid 11)

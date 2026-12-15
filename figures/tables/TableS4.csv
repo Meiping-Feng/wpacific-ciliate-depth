@@ -1,0 +1,49 @@
+"section","test","response","group","stratum","n","estimate_type","estimate","P"
+"Species richness and relative abundance","Spearman correlation with depth","species richness","aloricate","whole",53,"rho",-0.31476245,0.021701448
+"Species richness and relative abundance","Spearman correlation with depth","species richness","hyaline","whole",53,"rho",-0.31458196,0.021780991
+"Species richness and relative abundance","Spearman correlation with depth","species richness","agglutinated","whole",53,"rho",-0.46634343,0.00043227028
+"Species richness and relative abundance","Spearman correlation with depth","relative abundance","aloricate","whole",53,"rho",-0.022993678,0.8701827
+"Species richness and relative abundance","Spearman correlation with depth","relative abundance","hyaline","whole",53,"rho",0.057504401,0.68254365
+"Species richness and relative abundance","Spearman correlation with depth","relative abundance","agglutinated","whole",53,"rho",-0.48601406,0.00022480206
+"Size structure (ESD)","Kruskal-Wallis among occupancy classes","species ESD","all","whole",57,NA,NA,0.9357592
+"Size structure (ESD)","Spearman correlation with occupancy","species ESD","all","whole",57,"rho",0.033960416,0.80197842
+"Size structure (ESD)","Spearman correlation with depth retention ratio","species ESD","all","whole",54,"rho",0.095866476,0.4904591
+"Size structure (ESD)","Spearman correlation with depth","geometric mean ESD","all","whole",53,"rho",0.11795878,0.40022569
+"Size structure (ESD)","Spearman correlation with depth","minimum ESD","all","whole",53,"rho",0.19823382,0.15476039
+"Size structure (ESD)","Spearman correlation with depth","maximum ESD","all","whole",53,"rho",-0.15247871,0.27572158
+"Size structure (ESD)","Spearman correlation with depth","CV of ESD","all","whole",53,"rho",0.20419518,0.14247986
+"Size structure (ESD)","Spearman correlation with depth","geometric mean ESD","all","gt200",25,"rho",-0.022882316,0.91354514
+"Size structure (ESD)","Spearman correlation with depth","geometric mean ESD","intermediate","le200",28,"rho",0.4732791,0.010967592
+"Size structure (ESD)","Spearman correlation with depth","geometric mean ESD","satellite","le200",19,"rho",-0.041893743,0.8647842
+"Size structure (ESD)","Spearman correlation with depth","relative abundance","core","le200",28,"rho",0.61896724,0.00044558567
+"Size structure (ESD)","Kruskal-Wallis among depth zones","abundance-weighted geometric mean ESD","all","whole",53,NA,NA,0.015928015
+"Diversity","Kruskal-Wallis among depth zones","Shannon diversity","aloricate","whole",51,"chi2 (df = 4)",16.197961,0.0027647144
+"Diversity","Kruskal-Wallis among depth zones","Shannon diversity","tintinnid","whole",51,"chi2 (df = 4)",13.111174,0.010745162
+"Diversity","Kruskal-Wallis among depth zones","Shannon diversity","hyaline","whole",51,"chi2 (df = 4)",15.180986,0.0043401903
+"Diversity","Kruskal-Wallis among depth zones","Rao's Q of log10 ESD","aloricate","whole",51,"chi2 (df = 4)",10.697982,0.030176404
+"Diversity","Spearman correlation with depth","Shannon diversity","all","whole",53,"rho",-0.44779077,0.0007733998
+"Diversity","Spearman correlation with depth","Shannon diversity","aloricate","whole",51,"rho",-0.48739297,0.00028629863
+"Diversity","Spearman correlation with depth","Shannon diversity","tintinnid","whole",51,"rho",-0.34169692,0.014124916
+"Diversity","Spearman correlation with depth","Shannon diversity","hyaline","whole",51,"rho",-0.2676142,0.057622715
+"Diversity","Spearman correlation with depth","Shannon diversity","all","le200",28,"rho",-0.4945656,0.0074653992
+"Diversity","Spearman correlation with depth","Shannon diversity","aloricate","le200",28,"rho",-0.38260413,0.044490259
+"Diversity","Spearman correlation with depth","Shannon diversity","tintinnid","le200",28,"rho",-0.64080663,0.00023904677
+"Diversity","Spearman correlation with depth","Shannon diversity","hyaline","le200",28,"rho",-0.71793565,1.6990972e-05
+"Diversity","Spearman correlation with depth","Shannon diversity","all","gt200",25,"rho",0.14233576,0.49732039
+"Diversity","Spearman correlation with depth","Shannon diversity","aloricate","gt200",23,"rho",0.28788905,0.18283376
+"Diversity","Spearman correlation with depth","Shannon diversity","tintinnid","gt200",23,"rho",0.013477122,0.95133364
+"Diversity","Spearman correlation with depth","Shannon diversity","hyaline","gt200",23,"rho",0.012977969,0.95313414
+"Tintinnid LOD and redundancy","Wilcoxon, <=200 m vs >200 m","share of 36-40 um species in tintinnid richness","tintinnid","le200 vs gt200",53,NA,NA,0.79461495
+"Tintinnid LOD and redundancy","Spearman correlation with depth","mean LOD of detected species","tintinnid","whole",53,"rho",-0.25135958,0.0694376
+"Tintinnid LOD and redundancy","Spearman correlation with depth","largest LOD detected","tintinnid","le200",28,"rho",-0.39088202,0.039715701
+"Tintinnid LOD and redundancy","Spearman correlation with depth","smallest LOD detected","tintinnid","le200",28,"rho",0.1748434,0.37352727
+"Tintinnid LOD and redundancy","Wilcoxon, <=200 m vs >200 m","species richness (SR)","tintinnid","le200 vs gt200",53,"difference of means (>200 m minus <=200 m)",-2.8185714,0.0031939141
+"Tintinnid LOD and redundancy","Wilcoxon, <=200 m vs >200 m","occupied LOD size-classes","tintinnid","le200 vs gt200",53,"difference of means (>200 m minus <=200 m)",-1.4742857,0.018107055
+"Tintinnid LOD and redundancy","Wilcoxon, <=200 m vs >200 m","redundant species (R)","tintinnid","le200 vs gt200",53,"difference of means (>200 m minus <=200 m)",-1.3442857,0.00068550839
+"Tintinnid LOD and redundancy","Wilcoxon, <=200 m vs >200 m","%R","tintinnid","le200 vs gt200",53,"difference of means (>200 m minus <=200 m)",-3.6798979,0.10531626
+"Tintinnid LOD and redundancy","quasi-Poisson regression on log(SR) and log10(depth+1): depth term","occupied LOD size-classes","tintinnid","le200",28,"coefficient",0.0034938485,0.92336893
+"Tintinnid LOD and redundancy","quasi-Poisson regression on log(SR) and log10(depth+1): depth term","occupied LOD size-classes","tintinnid","gt200",25,"coefficient",-0.066764766,0.37236554
+"Tintinnid LOD and redundancy","Wilcoxon, <=200 m vs >200 m","share of agglutinated species in tintinnid richness","tintinnid","le200 vs gt200",53,NA,NA,0.0018436646
+"Tintinnid LOD and redundancy","binomial GLMM: lorica type x depth (hyaline and agglutinated counts of 53 samples)","species detected","tintinnid","whole",106,"coefficient",-0.09568566,0.52843416
+"Tintinnid LOD and redundancy","Spearman correlation with depth","number of 36-40 um species","agglutinated","whole",53,"rho",-0.52797247,4.8459172e-05
+"Tintinnid LOD and redundancy","Spearman correlation with depth","number of 36-40 um species","hyaline","whole",53,"rho",-0.11222528,0.42367455

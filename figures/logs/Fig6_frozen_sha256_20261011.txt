@@ -1,0 +1,16 @@
+# Fig. 6 (NCM/NST; renamed from Fig8_neutral_assembly) frozen 2026-10-11 (A5 full rerun; cache fig6_ncm_nst hit; PNG identical to pre-rename version)
+ed48cd2e10e21fa5fafeb9278aef49961c67baa49637de030436553a5c086d0d *figures/Fig6_neutral_assembly.png
+a406fc4eb2aa525a7f3a8e893bf261cfcc817ec3f2e553f0602412395435893c *figures/Fig6_neutral_assembly.pdf
+ee4e6c13e7951944bd7738c507d64f7e76db3ba38f3d18cb01137e79193d3cc8 *Code/Fig6_neutral_assembly.R
+6bf22b0ea014a5e2ef9dcea00654e48347630e92ddbc90f68ef539909de26ad9 *Code/functions.R
+# 2026-10-22 P1: panels c/d now read data/nst_group_x_zone.csv and data/nst_compare.csv (copied unchanged from ../SI/_fig8_extend_20261005); header comments fixed. PNG identical (cache hit; also identical in a clean no-cache rerun).
+ed48cd2e10e21fa5fafeb9278aef49961c67baa49637de030436553a5c086d0d *figures/Fig6_neutral_assembly.png
+06cc6c8ffcbf800512f88c907444db7464fadb3779c7f7831936dbc060a984c2 *figures/Fig6_neutral_assembly.pdf
+166316a4726ed603d28760fd8dd6bbd6a86bc44218f20be1b399b1905e8cecd7 *Code/Fig6_neutral_assembly.R
+ba9ad3d063e956dfb4cc4025baeba1d4484f3927f30469c7fddca5d48d7912a9 *data/nst_group_x_zone.csv
+c8223a786d3d7812aa1726742abc9ef5b65b45ae90e10d5d2b04a10c9d47304e *data/nst_compare.csv
+# 2026-10-23: width unified to 18.3 cm (FIG_W = 7.2 in in functions.R; was 9 in). Height 5.6 -> 6.0 in; a:b widths 2.3:1 -> 2.5:1; panel c x labels at 40 deg. Redraw only (cache fig6_ncm_nst hit); statistics unchanged. Old files in Code/_legacy/Fig6_width_before_20261023/.
+4dafebfb555f4261618ca4a5044455fc4d9881a68156dc097078033d186a9c5a *figures/Fig6_neutral_assembly.png
+17b9a4d60c1c07bf77aa0faae7488f54b4c3666e7bda56e470314fbc66a4f19e *figures/Fig6_neutral_assembly.pdf
+0476079f9d9622b996ae8d9c04251a6cb7418ba1dae32c1ebca774d110af5b84 *Code/Fig6_neutral_assembly.R
+e2e463e3f83f040a9b9b45ccb08e561bef790402289ab64d3671ac6e982b82bf *Code/functions.R

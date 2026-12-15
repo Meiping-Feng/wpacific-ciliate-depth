@@ -1,0 +1,18 @@
+null draws: 9999; samples per group: ALL=53, aloricate=51, loricate=51, hyaline=51
+ range     group         metric     est     lo       hi        p n_used
+   all       ALL  Rao's Q (ESD) -0.2741 -0.513  0.00413 0.047050     53
+   all       ALL SES of Rao's Q -0.1145 -0.380  0.16872 0.414182     53
+   all aloricate  Rao's Q (ESD) -0.3339 -0.564 -0.05587 0.016644     51
+   all aloricate SES of Rao's Q -0.1024 -0.375  0.18634 0.474757     51
+   all  loricate  Rao's Q (ESD) -0.2428 -0.492  0.04354 0.086087     51
+   all  loricate SES of Rao's Q  0.1552 -0.134  0.41999 0.276977     51
+   all   hyaline  Rao's Q (ESD) -0.2227 -0.476  0.06468 0.116234     51
+   all   hyaline SES of Rao's Q -0.0445 -0.324  0.24184 0.756487     51
+ le200       ALL  Rao's Q (ESD) -0.1822 -0.528  0.21590 0.353486     28
+ le200       ALL SES of Rao's Q  0.0683 -0.323  0.43980 0.729908     28
+ le200 aloricate  Rao's Q (ESD) -0.1067 -0.470  0.28808 0.588884     28
+ le200 aloricate SES of Rao's Q  0.0583 -0.332  0.43170 0.768120     28
+ le200  loricate  Rao's Q (ESD) -0.6566 -0.831 -0.36545 0.000148     28
+ le200  loricate SES of Rao's Q  0.0639 -0.327  0.43621 0.746819     28
+ le200   hyaline  Rao's Q (ESD) -0.6524 -0.828 -0.35915 0.000168     28
+ le200   hyaline SES of Rao's Q  0.2391 -0.158  0.56994 0.220376     28

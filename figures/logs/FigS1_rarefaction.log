@@ -1,0 +1,5 @@
+Warning message:
+In vegan::rarefy(S[i, ], sample = ss) :
+  most observed count data have counts 1, but smallest count is 2
+  figure: FigS1_rarefaction (6.2 x 4.4 in)
+Library size: 12,493-58,572 reads; expected richness at 12,493 reads: 6.7-31.8 (median 19.1)

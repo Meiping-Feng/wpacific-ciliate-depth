@@ -1,0 +1,26 @@
+        group             metric      scope  n     rho        p
+    Aloricate Relative abundance All depths 53 -0.0230 0.870183
+    Aloricate   Species richness All depths 53 -0.3148 0.021701
+      Hyaline Relative abundance All depths 53  0.0575 0.682544
+      Hyaline   Species richness All depths 53 -0.3146 0.021781
+ Agglutinated Relative abundance All depths 53 -0.4860 0.000225
+ Agglutinated   Species richness All depths 53 -0.4663 0.000432
+    Aloricate Relative abundance     ≤200 m 28  0.1885 0.336645
+    Aloricate   Species richness     ≤200 m 28  0.1044 0.597123
+      Hyaline Relative abundance     ≤200 m 28 -0.1833 0.350522
+      Hyaline   Species richness     ≤200 m 28 -0.5504 0.002408
+ Agglutinated Relative abundance     ≤200 m 28 -0.3838 0.043765
+ Agglutinated   Species richness     ≤200 m 28 -0.4286 0.022886
+    Aloricate Relative abundance     >200 m 25  0.0143 0.945722
+    Aloricate   Species richness     >200 m 25  0.2485 0.231016
+      Hyaline Relative abundance     >200 m 25 -0.0120 0.954514
+      Hyaline   Species richness     >200 m 25  0.3551 0.081484
+ Agglutinated Relative abundance     >200 m 25  0.1752 0.402092
+ Agglutinated   Species richness     >200 m 25  0.2325 0.263318
+        group                 metric mean_le200 mean_gt200     mw_p
+    Aloricate Relative abundance (%)      46.66     42.527 0.527048
+    Aloricate       Species richness      12.75      9.160 0.001051
+      Hyaline Relative abundance (%)      50.67     57.025 0.368238
+      Hyaline       Species richness       5.54      4.640 0.061017
+ Agglutinated Relative abundance (%)       2.67      0.448 0.000405
+ Agglutinated       Species richness       3.64      1.720 0.000971

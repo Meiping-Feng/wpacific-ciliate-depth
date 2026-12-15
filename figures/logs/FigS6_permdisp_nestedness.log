@@ -1,0 +1,21 @@
+  cache: figS6_permdisp_v1
+  figure: FigS6_permdisp_nestedness (7.2 x 6.0 in)
+ panel     group                      dropped  n      F      P nperm
+     a       all                         <NA> 53 1.7338 0.1546  9999
+     a aloricate                         <NA> 53 0.3636 0.8391  9999
+     a tintinnid                         <NA> 53 3.0503 0.0256  9999
+     a   hyaline                         <NA> 53 4.1261 0.0064  9999
+     b   hyaline         Amphorellopsis acuta 53 4.1062 0.0066  9999
+     b   hyaline          Eutintinnus fraknoi 53 1.2396 0.3162  9999
+     b   hyaline         Eutintinnus pectinis 53 1.2784 0.3032  9999
+     b   hyaline            Favella campanula 53 5.0060 0.0035  9999
+     b   hyaline           Metacylis angulata 53 2.9967 0.0258  9999
+     b   hyaline             Rhabdonella hebe 53 3.3151 0.0175  9999
+     b   hyaline        Salpingella acuminata 53 4.1062 0.0066  9999
+     b   hyaline Steenstrupiella steenstrupii 53 1.0225 0.4056  9999
+check vs TableS2 PERMDISP:
+     group     F_S6   P_S6 F_TableS2 P_TableS2 match
+       all 1.733819 0.1546  1.733819    0.1546  TRUE
+ aloricate 0.363581 0.8391  0.363581    0.8391  TRUE
+   hyaline 4.126130 0.0064  4.126130    0.0064  TRUE
+ tintinnid 3.050252 0.0256  3.050252    0.0256  TRUE

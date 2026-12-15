@@ -1,0 +1,11 @@
+# Fig. 2 frozen 2026-10-11 (A5 full rerun via run_all.R; PNG identical to 10-07 version; PDF first written from current script with FREEZE <- TRUE; old 10-04 PDF in Code/_legacy/A5_before_rerun_20261011/)
+7da0bf1a8328c6f78c3d8f9ce3ca15062e2726135672c6dc7e3ab5563d578eba *figures/Fig2_group_erosion.png
+d3775393e16dcdc12c09c50b5756e239b457d8692aaefe49713f813ce39776f2 *figures/Fig2_group_erosion.pdf
+58326e49ce580cdf184e5ae10847edd49553b59709ebddbdc1f2afe62e5ddd82 *figures/tables/Fig2_stats_depth_rho.csv
+b8b00fe594e54de819921c17308400c16ae8aac9e2c3b1dcdd82d342ba71a242 *figures/tables/Fig2_stats_le200_vs_gt200.csv
+8a78bea8ce6328f0ca8748867eea6aca2457a3325c044fbe6ed3f88a3922fd8d *Code/Fig2_group_erosion.R
+6bf22b0ea014a5e2ef9dcea00654e48347630e92ddbc90f68ef539909de26ad9 *Code/functions.R
+# 2026-10-22 P1 step 3: comments cleaned (dates, old names, preview switch removed); PNG identical, also in a clean no-cache rerun.
+7da0bf1a8328c6f78c3d8f9ce3ca15062e2726135672c6dc7e3ab5563d578eba *figures/Fig2_group_erosion.png
+bf1c9013a860bf3781b2392adad48414797a63df6e10d2038e33da991d96b0a2 *figures/Fig2_group_erosion.pdf
+572c5ab7b34a43ca9f9f709432d449542a7c2a6404de91c34cb6bd89410120e6 *Code/Fig2_group_erosion.R

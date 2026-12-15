@@ -1,0 +1,81 @@
+"block","item","stratum","n","estimate","P"
+"Fig7 panel c","%R rho with depth","whole",53,-0.16674144,0.2327417
+"Fig7 panel c","%R rho with depth","le200",28,-0.024648464,0.90091974
+"Fig7 panel c","%R rho with depth","gt200",25,0.24014086,0.24757887
+"Fig7 panel c","%R Kruskal-Wallis across zones",NA,53,NA,0.53626461
+"Fig7 panel c","Wilcoxon <=200 vs >200 m, per-sample SR (est = >200 minus <=200 mean)",NA,53,-2.8185714,0.0031939141
+"Fig7 panel c","Wilcoxon <=200 vs >200 m, per-sample SC (est = >200 minus <=200 mean)",NA,53,-1.4742857,0.018107055
+"Fig7 panel c","Wilcoxon <=200 vs >200 m, per-sample R (est = >200 minus <=200 mean)",NA,53,-1.3442857,0.00068550839
+"Fig7 panel c","Wilcoxon <=200 vs >200 m, per-sample pctR (est = >200 minus <=200 mean)",NA,53,-3.6798979,0.10531626
+"Fig7 panel a","share of species in 36-40 Wilcoxon <=200 vs >200 m",NA,53,NA,0.79461495
+"Fig7 panel a","share of species in 36-40 Kruskal-Wallis across zones",NA,53,NA,0.51235066
+"Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 20-24 (P BH-adjusted)",NA,53,NA,0.45543266
+"Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 24-28 (P BH-adjusted)",NA,53,NA,0.35585995
+"Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 32-36 (P BH-adjusted)",NA,53,NA,0.1887076
+"Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 36-40 (P BH-adjusted)",NA,53,NA,0.0052703623
+"Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 40-44 (P BH-adjusted)",NA,53,NA,0.69549506
+"Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 44-48 (P BH-adjusted)",NA,53,NA,0.45543266
+"Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 48-52 (P BH-adjusted)",NA,53,NA,0.024473743
+"Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 52-56 (P BH-adjusted)",NA,53,NA,0.55242135
+"Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 56-60 (P BH-adjusted)",NA,53,NA,0.068957819
+"Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 68-72 (P BH-adjusted)",NA,53,NA,0.12148772
+"Fig7 panel text","CWM LOD rho with depth","whole",53,-0.25135958,0.0694376
+"Fig7 panel text","CWM LOD rho with depth","le200",28,-0.33316552,0.083192011
+"Fig7 panel text","CWM LOD rho with depth","gt200",25,0.15583602,0.45696626
+"Fig7 panel text","36-40 um richness rho with depth: hyaline","whole",53,-0.11222528,0.42367455
+"Fig7 panel text","36-40 um richness rho with depth: agglutinated","whole",53,-0.52797247,4.8459172e-05
+"Fig7 panel text","36-40 um richness rho with depth: hyaline","le200",28,-0.57611821,0.0013347843
+"Fig7 panel text","36-40 um richness rho with depth: agglutinated","le200",28,-0.39872346,0.035578928
+"Fig7 panel text","36-40 um richness rho with depth: hyaline","gt200",25,0.35541703,0.081237639
+"Fig7 panel text","36-40 um richness rho with depth: agglutinated","gt200",25,0.25576557,0.21719983
+"Fig7 panel f","36-40 um GLMM type x depth estimate",NA,106,-0.51825951,0.044698357
+"Fig7 panel d","paired Wilcoxon detection frequency <=200 vs >200 m, intermediates",NA,14,NA,0.0010939399
+"Fig7 panel text","ESD Kruskal-Wallis across zones detected",NA,57,NA,0.35478027
+"Fig7 panel text","ESD Wilcoxon all 5 zones vs 1-4 zones",NA,57,NA,0.80311115
+"SR/SC/R vs depth","Spearman rho with log10(depth+1): SR","whole",53,-0.43696293,0.0010700635
+"SR/SC/R vs depth","Spearman rho with log10(depth+1): SR","le200",28,-0.52517783,0.004109335
+"SR/SC/R vs depth","Spearman rho with log10(depth+1): SR","gt200",25,0.33385581,0.10288905
+"SR/SC/R vs depth","Spearman rho with log10(depth+1): SC","whole",53,-0.37773102,0.0052957091
+"SR/SC/R vs depth","Spearman rho with log10(depth+1): SC","le200",28,-0.49553869,0.0073310487
+"SR/SC/R vs depth","Spearman rho with log10(depth+1): SC","gt200",25,0.24323384,0.2413559
+"SR/SC/R vs depth","Spearman rho with log10(depth+1): R","whole",53,-0.4701977,0.00038146419
+"SR/SC/R vs depth","Spearman rho with log10(depth+1): R","le200",28,-0.50416687,0.0062264568
+"SR/SC/R vs depth","Spearman rho with log10(depth+1): R","gt200",25,0.42112316,0.036042894
+"SC ~ SR regression","lm(SC ~ SR) slope","le200",28,0.61975054,2.7907984e-17
+"SC ~ SR regression","lm(SC ~ SR) R2","le200",28,0.93863785,NA
+"SC ~ SR regression","lm(SC ~ SR) slope","gt200",25,0.68295066,3.7165155e-13
+"SC ~ SR regression","lm(SC ~ SR) R2","gt200",25,0.90327817,NA
+"SC ~ SR regression","lm(SC ~ SR * layer) interaction, anova","le200 vs gt200",53,NA,0.25749919
+"quasi-Poisson","glm(SC ~ log(SR) + log10(depth+1)): depth coefficient","le200",28,0.0034938485,0.92336893
+"quasi-Poisson","glm(SC ~ log(SR)): deviance explained by log(SR) alone","le200",28,0.92282764,NA
+"quasi-Poisson","glm(SC ~ log(SR) + log10(depth+1)): depth coefficient","gt200",25,-0.066764766,0.37236554
+"quasi-Poisson","glm(SC ~ log(SR)): deviance explained by log(SR) alone","gt200",25,0.89993993,NA
+"quasi-Poisson","glm(R ~ log(SR) + log10(depth+1)): depth coefficient","le200",28,-0.0057540139,0.92345404
+"quasi-Poisson","glm(R ~ log(SR)): deviance explained by log(SR) alone","le200",28,0.81726186,NA
+"quasi-Poisson","glm(R ~ log(SR) + log10(depth+1)): depth coefficient","gt200",25,0.14049396,0.36313636
+"quasi-Poisson","glm(R ~ log(SR)): deviance explained by log(SR) alone","gt200",25,0.66748627,NA
+"36-40 um share","Spearman rho with log10(depth+1): share of 36-40 um reads in tintinnid reads","whole",53,0.39223399,0.0036748293
+"LOD extremes","Spearman rho with log10(depth+1): largest LOD detected","whole",53,-0.35686835,0.0087138901
+"LOD extremes","Spearman rho with log10(depth+1): smallest LOD detected","whole",53,0.18886857,0.17560147
+"36-40 um share","Spearman rho with log10(depth+1): share of 36-40 um reads in tintinnid reads","le200",28,0.58302899,0.0011297372
+"LOD extremes","Spearman rho with log10(depth+1): largest LOD detected","le200",28,-0.39088202,0.039715701
+"LOD extremes","Spearman rho with log10(depth+1): smallest LOD detected","le200",28,0.1748434,0.37352727
+"36-40 um share","Spearman rho with log10(depth+1): share of 36-40 um reads in tintinnid reads","gt200",25,0.13615657,0.51636275
+"LOD extremes","Spearman rho with log10(depth+1): largest LOD detected","gt200",25,0.30251467,0.14160787
+"LOD extremes","Spearman rho with log10(depth+1): smallest LOD detected","gt200",25,-0.15617797,0.45596696
+"Lorica type","Spearman rho with log10(depth+1): SR, hyaline","whole",53,-0.31458196,0.021780991
+"Lorica type","Spearman rho with log10(depth+1): SR, hyaline","le200",28,-0.55038394,0.0024081836
+"Lorica type","Spearman rho with log10(depth+1): SR, hyaline","gt200",25,0.35514867,0.081483953
+"Lorica type","Kruskal-Wallis across depth zones: SR, hyaline","whole",53,NA,0.00032364263
+"Lorica type","Wilcoxon <=200 m vs >200 m: SR, hyaline","le200 vs gt200",53,NA,0.061017125
+"Lorica type","Spearman rho with log10(depth+1): SR, agglutinated","whole",53,-0.46634343,0.00043227028
+"Lorica type","Spearman rho with log10(depth+1): SR, agglutinated","le200",28,-0.42855151,0.022885632
+"Lorica type","Spearman rho with log10(depth+1): SR, agglutinated","gt200",25,0.23253765,0.26331816
+"Lorica type","Kruskal-Wallis across depth zones: SR, agglutinated","whole",53,NA,0.0023033688
+"Lorica type","Wilcoxon <=200 m vs >200 m: SR, agglutinated","le200 vs gt200",53,NA,0.00097106691
+"Lorica type","Spearman rho with log10(depth+1): agglutinated share of tintinnid SR","whole",53,-0.42327779,0.0015890162
+"Lorica type","Spearman rho with log10(depth+1): agglutinated share of tintinnid SR","le200",28,-0.25461243,0.19103286
+"Lorica type","Spearman rho with log10(depth+1): agglutinated share of tintinnid SR","gt200",25,0.17825151,0.39394433
+"Lorica type","Kruskal-Wallis across depth zones: agglutinated share of tintinnid SR","whole",53,NA,0.017823712
+"Lorica type","Wilcoxon <=200 m vs >200 m: agglutinated share of tintinnid SR","le200 vs gt200",53,NA,0.0018436646
+"Lorica type","binomial GLMM cbind(detected, undetected) ~ lorica type * z(log10(depth+1)) + (1 | sample): interaction","whole",106,-0.09568566,0.52843416

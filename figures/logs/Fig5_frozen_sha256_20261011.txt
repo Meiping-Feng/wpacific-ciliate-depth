@@ -1,0 +1,19 @@
+# Fig. 5 (renamed 2026-10-11 from Fig7_beta; caches renamed fig7_* -> fig5_*) frozen 2026-10-11: ≤200 m highlight frame removed, redraw only (caches fig5_beta_tests_v2, fig5_b_richness_mantel_v1, fig5_depth_tests_v3 hit). Old script/figure: Code/_legacy/Fig7beta_before_20261011_noframe/
+c2d30944f0cac34702639b9b5f27a81bd407ce26314abcecac87d9b132631cd0 *figures/Fig5_beta.png
+404bb85e8202bc7da57c5dd348c7b2056075f156388412ff9c38adf01670d125 *figures/Fig5_beta.pdf
+84b142ccea5d9bfd482b654f66a408ccbe462f3bc9120ec0fc136f7eaaac688b *Code/Fig5_beta.R
+4539fa6439059f068ab1448970ec5102b3175fa19f46f151eda113e643e1ad86 *Code/functions.R
+
+# 2026-10-11 A5 rerun (after rename): PNG identical; PDF regenerated, differs only in creation-date metadata; script hashes as of now (Fig5/Fig7 scripts and functions.R changed only in comments during the A4 rename). Current:
+c2d30944f0cac34702639b9b5f27a81bd407ce26314abcecac87d9b132631cd0 *figures/Fig5_beta.png
+32a5c95a961c011288374e8b9f70f197180e1d1b070964ff3a94fae47ecc6faa *figures/Fig5_beta.pdf
+4ebf18a789327e2bfcd121fb0753a0947e7bc2ddf0bd18448cf430343200615e *Code/Fig5_beta.R
+6bf22b0ea014a5e2ef9dcea00654e48347630e92ddbc90f68ef539909de26ad9 *Code/functions.R
+# 2026-10-22 P1: panel b jitter given a fixed seed (position_jitter seed = 2098159268, the seed drawn in the cache-hit run); PNG and Fig5 tables identical with cache and in a clean no-cache run.
+c2d30944f0cac34702639b9b5f27a81bd407ce26314abcecac87d9b132631cd0 *figures/Fig5_beta.png
+5207c6f5e0d453a589dcaa87d8aeb2433c4d9e694c497c43ec4cd4eb89ed9534 *figures/Fig5_beta.pdf
+9c697e78641d60b3e8308c0593932ebe734b99ced25711a7bdc6af96e1b5ffc5 *Code/Fig5_beta.R
+# 2026-10-22 P1 step 3: comments cleaned (dates, old names, preview switch removed); PNG identical, also in a clean no-cache rerun.
+c2d30944f0cac34702639b9b5f27a81bd407ce26314abcecac87d9b132631cd0 *figures/Fig5_beta.png
+62c8a088beeac2389d8aa98d4de9ea9d80909c4d0990466e7da8cb68bfdad93e *figures/Fig5_beta.pdf
+b80c717ac7685c837ab6f9ab20746cd94eddce26655886c055aff8e60559709a *Code/Fig5_beta.R

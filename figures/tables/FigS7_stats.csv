@@ -1,0 +1,108 @@
+"panel","item","stratum","n","estimate","P"
+"a","Spearman rho with log10(depth+1): SR","whole",53,-0.436962928623487,0.00107006346344854
+"a","Spearman rho with log10(depth+1): SR","le200",28,-0.525177834894544,0.00410933496622531
+"a","Spearman rho with log10(depth+1): SR","gt200",25,0.33385580607393,0.102889050424199
+"a","Spearman rho with log10(depth+1): SC","whole",53,-0.377731016225487,0.00529570909740063
+"a","Spearman rho with log10(depth+1): SC","le200",28,-0.495538685816704,0.0073310487223322
+"a","Spearman rho with log10(depth+1): SC","gt200",25,0.243233838191915,0.241355901135248
+"a","Spearman rho with log10(depth+1): R","whole",53,-0.470197695893128,0.000381464186327046
+"a","Spearman rho with log10(depth+1): R","le200",28,-0.50416687092232,0.00622645682036872
+"a","Spearman rho with log10(depth+1): R","gt200",25,0.421123162966466,0.0360428935659924
+"a","Spearman rho with log10(depth+1): pctR","whole",53,-0.166741437744026,0.232741697918157
+"a","Spearman rho with log10(depth+1): pctR","le200",28,-0.0246484639408616,0.900919741433742
+"a","Spearman rho with log10(depth+1): pctR","gt200",25,0.240140863001807,0.247578873178652
+"b","detection frequency (%): Amphorellopsis acuta","SRF",7,100,NA
+"b","detection frequency (%): Amphorellopsis acuta","BAT",10,100,NA
+"b","detection frequency (%): Amphorellopsis acuta","EPI",21,100,NA
+"b","detection frequency (%): Amphorellopsis acuta","ABY",8,100,NA
+"b","detection frequency (%): Amphorellopsis acuta","MESO",7,100,NA
+"b","detection frequency (%): Codonellopsis americana","SRF",7,57.1428571428571,NA
+"b","detection frequency (%): Codonellopsis americana","EPI",21,42.8571428571429,NA
+"b","detection frequency (%): Codonellopsis americana","MESO",7,42.8571428571429,NA
+"b","detection frequency (%): Codonellopsis americana","BAT",10,0,NA
+"b","detection frequency (%): Codonellopsis americana","ABY",8,37.5,NA
+"b","detection frequency (%): Codonellopsis nipponica","SRF",7,100,NA
+"b","detection frequency (%): Codonellopsis nipponica","EPI",21,76.1904761904762,NA
+"b","detection frequency (%): Codonellopsis nipponica","MESO",7,28.5714285714286,NA
+"b","detection frequency (%): Codonellopsis nipponica","BAT",10,50,NA
+"b","detection frequency (%): Codonellopsis nipponica","ABY",8,75,NA
+"b","detection frequency (%): Eutintinnus fraknoi","SRF",7,85.7142857142857,NA
+"b","detection frequency (%): Eutintinnus fraknoi","EPI",21,42.8571428571429,NA
+"b","detection frequency (%): Eutintinnus fraknoi","MESO",7,57.1428571428571,NA
+"b","detection frequency (%): Eutintinnus fraknoi","BAT",10,30,NA
+"b","detection frequency (%): Eutintinnus fraknoi","ABY",8,50,NA
+"b","detection frequency (%): Eutintinnus pectinis","SRF",7,100,NA
+"b","detection frequency (%): Eutintinnus pectinis","EPI",21,90.4761904761905,NA
+"b","detection frequency (%): Eutintinnus pectinis","MESO",7,71.4285714285714,NA
+"b","detection frequency (%): Eutintinnus pectinis","BAT",10,90,NA
+"b","detection frequency (%): Eutintinnus pectinis","ABY",8,87.5,NA
+"b","detection frequency (%): Favella campanula","MESO",7,0,NA
+"b","detection frequency (%): Favella campanula","SRF",7,57.1428571428571,NA
+"b","detection frequency (%): Favella campanula","BAT",10,10,NA
+"b","detection frequency (%): Favella campanula","EPI",21,28.5714285714286,NA
+"b","detection frequency (%): Favella campanula","ABY",8,25,NA
+"b","detection frequency (%): Metacylis angulata","ABY",8,62.5,NA
+"b","detection frequency (%): Metacylis angulata","MESO",7,14.2857142857143,NA
+"b","detection frequency (%): Metacylis angulata","SRF",7,100,NA
+"b","detection frequency (%): Metacylis angulata","BAT",10,10,NA
+"b","detection frequency (%): Metacylis angulata","EPI",21,19.047619047619,NA
+"b","detection frequency (%): Rhabdonella hebe","EPI",21,90.4761904761905,NA
+"b","detection frequency (%): Rhabdonella hebe","ABY",8,87.5,NA
+"b","detection frequency (%): Rhabdonella hebe","SRF",7,100,NA
+"b","detection frequency (%): Rhabdonella hebe","BAT",10,40,NA
+"b","detection frequency (%): Rhabdonella hebe","MESO",7,57.1428571428571,NA
+"b","detection frequency (%): Salpingella acuminata","SRF",7,100,NA
+"b","detection frequency (%): Salpingella acuminata","EPI",21,100,NA
+"b","detection frequency (%): Salpingella acuminata","MESO",7,100,NA
+"b","detection frequency (%): Salpingella acuminata","BAT",10,100,NA
+"b","detection frequency (%): Salpingella acuminata","ABY",8,100,NA
+"b","detection frequency (%): Steenstrupiella steenstrupii","SRF",7,85.7142857142857,NA
+"b","detection frequency (%): Steenstrupiella steenstrupii","EPI",21,23.8095238095238,NA
+"b","detection frequency (%): Steenstrupiella steenstrupii","MESO",7,28.5714285714286,NA
+"b","detection frequency (%): Steenstrupiella steenstrupii","BAT",10,20,NA
+"b","detection frequency (%): Steenstrupiella steenstrupii","ABY",8,62.5,NA
+"b","detection frequency (%): Stenosemella nivalis","SRF",7,14.2857142857143,NA
+"b","detection frequency (%): Stenosemella nivalis","EPI",21,0,NA
+"b","detection frequency (%): Stenosemella nivalis","MESO",7,0,NA
+"b","detection frequency (%): Stenosemella nivalis","BAT",10,0,NA
+"b","detection frequency (%): Stenosemella nivalis","ABY",8,0,NA
+"b","detection frequency (%): Stenosemella ventricosa","MESO",7,14.2857142857143,NA
+"b","detection frequency (%): Stenosemella ventricosa","EPI",21,23.8095238095238,NA
+"b","detection frequency (%): Stenosemella ventricosa","ABY",8,25,NA
+"b","detection frequency (%): Stenosemella ventricosa","SRF",7,57.1428571428571,NA
+"b","detection frequency (%): Stenosemella ventricosa","BAT",10,0,NA
+"b","detection frequency (%): Tintinnidium mucicola","BAT",10,20,NA
+"b","detection frequency (%): Tintinnidium mucicola","EPI",21,80.9523809523809,NA
+"b","detection frequency (%): Tintinnidium mucicola","ABY",8,25,NA
+"b","detection frequency (%): Tintinnidium mucicola","MESO",7,28.5714285714286,NA
+"b","detection frequency (%): Tintinnidium mucicola","SRF",7,57.1428571428571,NA
+"b","detection frequency (%): Tintinnopsis cylindrica","SRF",7,28.5714285714286,NA
+"b","detection frequency (%): Tintinnopsis cylindrica","BAT",10,0,NA
+"b","detection frequency (%): Tintinnopsis cylindrica","EPI",21,9.52380952380952,NA
+"b","detection frequency (%): Tintinnopsis cylindrica","ABY",8,25,NA
+"b","detection frequency (%): Tintinnopsis cylindrica","MESO",7,14.2857142857143,NA
+"b","detection frequency (%): Tintinnopsis lohmanni","SRF",7,28.5714285714286,NA
+"b","detection frequency (%): Tintinnopsis lohmanni","EPI",21,9.52380952380952,NA
+"b","detection frequency (%): Tintinnopsis lohmanni","MESO",7,14.2857142857143,NA
+"b","detection frequency (%): Tintinnopsis lohmanni","BAT",10,10,NA
+"b","detection frequency (%): Tintinnopsis lohmanni","ABY",8,12.5,NA
+"b","detection frequency (%): Tintinnopsis radix","SRF",7,0,NA
+"b","detection frequency (%): Tintinnopsis radix","EPI",21,4.76190476190476,NA
+"b","detection frequency (%): Tintinnopsis radix","MESO",7,0,NA
+"b","detection frequency (%): Tintinnopsis radix","BAT",10,0,NA
+"b","detection frequency (%): Tintinnopsis radix","ABY",8,0,NA
+"b","detection frequency (%): Tintinnopsis sp. 3-QD-07111301","SRF",7,100,NA
+"b","detection frequency (%): Tintinnopsis sp. 3-QD-07111301","EPI",21,57.1428571428571,NA
+"b","detection frequency (%): Tintinnopsis sp. 3-QD-07111301","MESO",7,14.2857142857143,NA
+"b","detection frequency (%): Tintinnopsis sp. 3-QD-07111301","BAT",10,20,NA
+"b","detection frequency (%): Tintinnopsis sp. 3-QD-07111301","ABY",8,62.5,NA
+"b","detection frequency (%): Tintinnopsis sp. HCB-2005","SRF",7,42.8571428571429,NA
+"b","detection frequency (%): Tintinnopsis sp. HCB-2005","EPI",21,14.2857142857143,NA
+"b","detection frequency (%): Tintinnopsis sp. HCB-2005","MESO",7,0,NA
+"b","detection frequency (%): Tintinnopsis sp. HCB-2005","BAT",10,10,NA
+"b","detection frequency (%): Tintinnopsis sp. HCB-2005","ABY",8,0,NA
+"b","detection frequency (%): Tintinnopsis uruguayensis","MESO",7,0,NA
+"b","detection frequency (%): Tintinnopsis uruguayensis","SRF",7,0,NA
+"b","detection frequency (%): Tintinnopsis uruguayensis","BAT",10,0,NA
+"b","detection frequency (%): Tintinnopsis uruguayensis","EPI",21,4.76190476190476,NA
+"b","detection frequency (%): Tintinnopsis uruguayensis","ABY",8,0,NA

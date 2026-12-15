@@ -1,0 +1,43 @@
+"panel","item","est","p","n"
+"c","%R rho with depth: whole",-0.166741437744026,0.232741697918157,53
+"c","%R rho with depth: photic",-0.0246484639408616,0.900919741433742,28
+"c","%R rho with depth: aphotic",0.240140863001807,0.247578873178652,25
+"c","%R Kruskal-Wallis across zones",NA,0.536264609678739,53
+"c","Wilcoxon <=200 vs >200 m, per-sample SR (est = >200 minus <=200 mean)",-2.81857142857143,0.00319391408982234,53
+"c","Wilcoxon <=200 vs >200 m, per-sample SC (est = >200 minus <=200 mean)",-1.47428571428571,0.0181070552096992,53
+"c","Wilcoxon <=200 vs >200 m, per-sample R (est = >200 minus <=200 mean)",-1.34428571428571,0.000685508389921056,53
+"c","Wilcoxon <=200 vs >200 m, per-sample pctR (est = >200 minus <=200 mean)",-3.67989787989788,0.105316260135864,53
+"a","share of species in 36-40 Wilcoxon <=200 vs >200 m",NA,0.794614950367002,53
+"a","share of species in 36-40 Kruskal-Wallis across zones",NA,0.512350657675813,53
+"text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 20-24 (P BH-adjusted)",NA,0.455432658291941,53
+"text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 24-28 (P BH-adjusted)",NA,0.355859948478512,53
+"text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 32-36 (P BH-adjusted)",NA,0.18870760454748,53
+"text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 36-40 (P BH-adjusted)",NA,0.00527036231074294,53
+"text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 40-44 (P BH-adjusted)",NA,0.695495061743918,53
+"text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 44-48 (P BH-adjusted)",NA,0.455432658291941,53
+"text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 48-52 (P BH-adjusted)",NA,0.0244737432606205,53
+"text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 52-56 (P BH-adjusted)",NA,0.552421347516363,53
+"text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 56-60 (P BH-adjusted)",NA,0.0689578187135763,53
+"text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 68-72 (P BH-adjusted)",NA,0.121487717482222,53
+"text","CWM LOD rho with depth: whole",-0.251359575062115,0.0694375997686011,53
+"text","CWM LOD rho with depth: photic",-0.33316552098766,0.0831920112478079,28
+"text","CWM LOD rho with depth: aphotic",0.15583601770261,0.456966264298873,25
+"text","36-40 um richness rho with depth: hyaline whole",-0.112225277249593,0.423674549621365,53
+"text","36-40 um richness rho with depth: agglutinated whole",-0.527972473233557,4.84591715979201e-05,53
+"text","36-40 um richness rho with depth: hyaline photic",-0.576118205379711,0.00133478425523742,28
+"text","36-40 um richness rho with depth: agglutinated photic",-0.398723460783842,0.0355789281173707,28
+"text","36-40 um richness rho with depth: hyaline aphotic",0.35541702838797,0.0812376385715806,25
+"text","36-40 um richness rho with depth: agglutinated aphotic",0.255765568287081,0.217199830398758,25
+"f","36-40 um GLMM type x depth estimate",-0.518259509345255,0.0446983568079502,106
+"d","paired Wilcoxon detection frequency <=200 vs >200 m, intermediates",NA,0.001093939947288,14
+"b","pooled R (est) and %R: Full-depth",9,NA,19
+"b","pooled R (est) and %R: ≤200 m",9,NA,19
+"b","pooled R (est) and %R: >200 m",7,NA,16
+"b","pooled R (est) and %R: SRF",7,NA,17
+"b","pooled R (est) and %R: EPI",9,NA,18
+"b","pooled R (est) and %R: MESO",6,NA,14
+"b","pooled R (est) and %R: BAT",5,NA,13
+"b","pooled R (est) and %R: ABY",6,NA,15
+"text","ESD Kruskal-Wallis across zones detected",NA,0.354780265284133,57
+"text","ESD Wilcoxon all 5 zones vs 1-4 zones",NA,0.80311114867787,57
+"text","Levins' B rho with ESD",0.00775350374718157,0.954352723505632,57
