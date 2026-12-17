@@ -1,8 +1,8 @@
 ﻿# Ciliate assemblages along a full-depth gradient in the tropical western Pacific
 
-Code and data for the manuscript *"Species richness and size structure respond
-differently to depth in ciliate assemblages of the tropical western Pacific water
-column"* (Feng et al.): main-text Figs. 2–7, Supplementary Figs. S1–S7 and
+Code and data for the manuscript *"Species loss with depth is random with respect to size
+in ciliate assemblages from the surface to abyssal waters of the tropical western
+Pacific"* (Feng et al.): main-text Figs. 2–7, Supplementary Figs. S1–S7 and
 Supplementary Tables S1–S4. Additional Fig. 7 statistics are supplied as a repository CSV.
 
 Ciliate 18S rRNA metabarcoding data from 53 water samples (2–5,373 m, six stations,
@@ -108,8 +108,8 @@ variable `NO_CACHE=1` to recompute everything.
 | File | Description |
 | --- | --- |
 | `species_reads_raw.csv` | Ciliate reads per species (rows, 61) and sample (columns, 53), after removal of non-target and misidentified taxa. |
-| `species_reads_rarefied.csv` | The same table rarefied to 12,493 reads per sample (reference copy, see *Rarefaction*). |
-| `traits.csv` | One row per species: taxonomy, morphotype, lorica type, lorica oral diameter (LOD), cell size (ESD), the raw size records, how ESD was obtained and its references. |
+| `species_reads_rarefied.csv` | Rarefied to 12,493 reads per sample; the two species with no reads left (*Oxytricha* sp. Oc_L1, *Schmidingerella* sp. LAK-2008) are removed, leaving the 59 species analysed (reference copy, see *Rarefaction*). |
+| `traits.csv` | One row per analysed species (59): taxonomy, morphotype, lorica type, lorica oral diameter (LOD), cell size (ESD), the raw size records, how ESD was obtained and its references. |
 | `traits_references.csv` | The references cited in `traits.csv`, including the gap-filling rule. |
 | `nst_group_x_zone.csv` | Precomputed by the authors with the NST package and supplied with the repository (Fig. 6c, d read it directly; no script here writes it). NST (`NST::tNST`, Jaccard presence-absence, PF null model, 1,000 randomisations; `nst.boot`, 1,000 bootstraps) for all species, aloricates and tintinnids by depth zone (`zone5`) and by layer (`layer2`, ≤200 m / >200 m): observed NST, bootstrap mean and SD (Fig. 6c, d). |
 | `nst_compare.csv` | Precomputed together with `nst_group_x_zone.csv` (`NST::nst.boot`, parameters as above) and supplied with the repository. Pairwise bootstrap comparisons of NST between zones and between layers from the same runs; `p.count` is the bootstrap P shown in Fig. 6d. |
@@ -126,7 +126,7 @@ BAT >1,000–4,000 m, ABY >4,000 m; the code re-derives it from `Depth_m`);
 
 **`traits.csv`** — the complete trait table and the single source of every size
 value used in the analyses; the code reads it as given and computes or fills
-nothing. `species` (matches the species tables); `morphotype` aloricate /
+nothing. `species` (the 59 analysed species, matched by name with the species tables); `morphotype` aloricate /
 loricate (tintinnid); `lorica_type` aloricate / hyaline / partially or totally
 agglutinated; `cell_L_um`, `cell_W_um` cell length and width (µm), aloricates;
 `LOD_um` lorica oral diameter (µm) and `LOD_size_class` (4-µm classes);
@@ -135,7 +135,8 @@ agglutinated; `cell_L_um`, `cell_W_um` cell length and width (µm), aloricates;
 `body_volume_um3` directly compiled cell volume (µm³; *Salpingella acuminata*,
 *Steenstrupiella steenstrupii* only); `ESD_um` equivalent spherical diameter (µm),
 2 decimals, NA = no size record and no donor (excluded from ESD analyses);
-`ESD_basis` `own species` / `genus mean` / `family mean` / `NA`; `ESD_formula` how
+`ESD_basis` `own species` / `genus mean` / `family mean` / `genus value (external)`
+(value of a congener outside this data set; *Anteholosticha* sp., from *A. warreni*) / `NA`; `ESD_formula` how
 `ESD_um` follows from the other columns (below); `ESD_donors` the species whose
 values were averaged (genus/family means, separated by "; "); `size_method` how
 the cited dimensions were obtained (`protargol`, `in vivo`, `silver`, `compiled`
@@ -156,10 +157,9 @@ Missing sizes were filled with one rule (ref_id `Pata2025`, described in
 `traits_references.csv`): own-species literature value (most recent publication; protargol;
 largest population), else the mean of the congeners with a value in this data set, else the mean of the confamilial
 species, else NA. Tintinnids identified to genus only carry the genus-mean LOD
-and LL (`ESD_basis` = `genus mean`, `ESD_formula` = `lorica volume / 3`);
-*Schmidingerella*, split from *Favella*, is treated as congeneric with *Favella*. Species
-with `ESD_formula` other than `mean of donors` enter the Rao Q (ESD) panel of
-Fig. 4.
+and LL (`ESD_basis` = `genus mean`, `ESD_formula` = `lorica volume / 3`).
+All species with an ESD value (57 of 59) enter the size analyses, including the
+Rao Q (ESD) panel of Fig. 4.
 
 **`traits_references.csv`** — `ref_id`; `citation`; `DOI`; `zotero_key`;
 `value_location` the table/page the values were taken from (for `Pata2025`, the
@@ -181,5 +181,5 @@ published results are always reproduced.
   currency for beta diversity.
 - Permutation tests use 9,999 permutations with `set.seed(123)` before each test;
   results are deterministic.
-- Depth correlations are Spearman correlations with depth; depth zones are used
-  for PERMANOVA grouping and display only.
+- Depth trends are tested with Spearman correlations with depth; depth zones are
+  compared with PERMANOVA or Kruskal–Wallis tests.

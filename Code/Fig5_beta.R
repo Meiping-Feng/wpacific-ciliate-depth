@@ -6,7 +6,7 @@
 #  Depends only on functions.R and betapart. The permutation tests are cached
 #  in cache/fig5_beta_tests_v2.RData, cache/fig5_depth_tests_v3.RData and
 #  cache/fig5_b_richness_mantel_v1.RData.
-#  Output: figures/Fig5_beta.png (7.2 x 6.0 in), figures/tables/Fig5_stats.csv,
+#  Output: figures/Fig5_beta.{png,pdf} (7.2 x 6.0 in), figures/tables/Fig5_stats.csv,
 #          Fig5_b_richness_mantel.csv, Fig5_e_station_partition.csv (+ _by_station)
 #
 #  Run from anywhere inside the repository:

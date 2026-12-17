@@ -21,7 +21,7 @@
 #         Spearman rho of SES with depth; line = lm on log10(depth + 1); point
 #         colour = share of tintinnids among the detected species with an ESD.
 #         Annotation: odds ratio of the ESD x depth term of the all-species GLMM (d).
-#         #    - a  spectrum centre: geometric-mean ESD of the species detected in a
+#    - a  spectrum centre: geometric-mean ESD of the species detected in a
 #         sample (presence-absence), all / aloricate / tintinnid; linear fits on
 #         log10(depth + 1) within <= 200 m and > 200 m (dashed = n.s.).
 #    - c  GLMM (<= 200 m): presence ~ scale(log10 ESD) * scale(log10(depth + 1))

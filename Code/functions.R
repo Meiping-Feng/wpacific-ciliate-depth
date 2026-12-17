@@ -1,5 +1,5 @@
 # =============================================================================
-#  functions.R -- shared engine for the North Pacific ciliate depth-gradient study.
+#  functions.R -- shared engine for the tropical western Pacific ciliate depth-gradient study.
 # -----------------------------------------------------------------------------
 #  Sourced by every figure script (Code/Fig2_*.R ... Code/Fig7_*.R).
 #  A single source() call:
@@ -19,8 +19,8 @@
 #    species_reads_rarefied.csv   rarefied to 12,493 reads (reference copy), 59 x 53
 #                                 (the 2 species with no reads after rarefaction removed)
 #    traits.csv                   lorica and size records, ESD, how it was obtained
-#                                 and its references, one row per species (61;
-#                                 the 59 analysed species are selected by name)
+#                                 and its references, one row per analysed species (59),
+#                                 matched to the read tables by name
 #    traits_references.csv        references cited in traits.csv (ref_id), incl.
 #                                 the gap-filling rule
 #    environment.csv              sample metadata and environment (54 rows; one
