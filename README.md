@@ -1,4 +1,4 @@
-﻿# Ciliate assemblages along a full-depth gradient in the tropical western Pacific
+﻿# wpacific-ciliate-depth: ciliate assemblages from the surface to abyssal waters of the tropical western Pacific
 
 Code and data for the manuscript *"Species loss with depth is random with respect to size
 in ciliate assemblages from the surface to abyssal waters of the tropical western
