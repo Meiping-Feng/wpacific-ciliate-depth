@@ -1,8 +1,6 @@
 # Sequence data
 
-The raw sequencing reads of this study are no longer available from the
-sequencing provider. This folder therefore archives the processed data delivered
-with the sequencing report: the OTU table and the OTU representative sequences,
+This folder archives the processed data delivered with the sequencing report: the OTU table and the OTU representative sequences,
 together with the ciliate subset used in the analysis. Sample metadata are in
 `../environment.csv` (matched by sample ID).
 
