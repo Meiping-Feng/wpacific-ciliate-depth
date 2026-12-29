@@ -14,3 +14,7 @@ e3d16e045082f72547f3a1bf5fad3db2b2fea05fe8abe8c854e9c5502c5c2033 *Code/Fig7_tint
 67a9d755da800b4a369409ee404353c73f20eae46bf6f75ab715de6e478e0016 *figures/Fig7_tintinnid_lod.png
 ce50ce5ea0c806b74c70337410ab7bf3697f422a10599a8eb6d937d650b61429 *figures/Fig7_tintinnid_lod.pdf
 23926252dd0ab8c98ca2b7da09973112c98ad13f46b7ca8408de2b9a7d34e14f *Code/Fig7_tintinnid_lod.R
+# 2026-12-29 LOD size-class label of Stenosemella nivalis corrected (20-24 -> 16-20) in data/traits.csv; statistics unchanged.
+8bcf3516c2208543baf8112548eea581772e56074333a4ca8d58f30b30f51037 *figures/Fig7_tintinnid_lod.png
+0457664dd76ec0df56be25fdebbaec471309e5e10d6741b1035004f1df039f81 *figures/Fig7_tintinnid_lod.pdf
+1dcf2d71d48e627cd60db3d14276e28998bf7669df08a7d511564b57a5b9ff7b *figures/tables/Fig7_stats.csv

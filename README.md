@@ -36,7 +36,7 @@ Code/
   FigS2_environment.R       Fig. S2: temperature and salinity profiles of the stations.
   FigS3_abundant_species_depth.R
                             Fig. S3: depth trends of the twelve most abundant species;
-                            statistics in Table S1.
+                            statistics in figures/tables/TableS1.csv.
   FigS4_community_esd.R     Fig. S4: community ESD spectrum against depth, within-group
                             null model and GLMM; statistics in Table S3.
   FigS5_sizediv_null.R      Fig. S5: Rao's Q of ESD against depth, observed vs null-model
@@ -164,7 +164,8 @@ Rao Q (ESD) panel of Fig. 4.
 **`traits_references.csv`** — `ref_id`; `citation`; `DOI`; `zotero_key`;
 `value_location` the table/page the values were taken from (for `Pata2025`, the
 gap-filling rule as applied); `size_method`; `species_covered`. The same
-information is given per species in Table S1 of the paper.
+information is given per species in `figures/tables/TableS1.csv`, which also holds the
+occupancy, relative abundance and depth trends of the species listed in Table S1 of the paper.
 
 ## Rarefaction
 

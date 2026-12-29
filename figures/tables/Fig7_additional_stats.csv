@@ -9,7 +9,7 @@
 "Fig7 panel c","Wilcoxon <=200 vs >200 m, per-sample pctR (est = >200 minus <=200 mean)",NA,53,-3.6798979,0.10531626
 "Fig7 panel a","share of species in 36-40 Wilcoxon <=200 vs >200 m",NA,53,NA,0.79461495
 "Fig7 panel a","share of species in 36-40 Kruskal-Wallis across zones",NA,53,NA,0.51235066
-"Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 20-24 (P BH-adjusted)",NA,53,NA,0.45543266
+"Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 16-20 (P BH-adjusted)",NA,53,NA,0.45543266
 "Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 24-28 (P BH-adjusted)",NA,53,NA,0.35585995
 "Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 32-36 (P BH-adjusted)",NA,53,NA,0.1887076
 "Fig7 panel text","Wilcoxon <=200 vs >200 m, species per sample in LOD-SC 36-40 (P BH-adjusted)",NA,53,NA,0.0052703623

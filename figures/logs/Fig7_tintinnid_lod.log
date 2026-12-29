@@ -19,7 +19,7 @@ c  per-sample means <=200 m vs >200 m (Wilcoxon):
 a  per-sample share of species in 36-40: Full-depth 0.51, ≤200 m 0.50, >200 m 0.53, SRF 0.45, EPI 0.51, MESO 0.54, BAT 0.58, ABY 0.47; <=200 vs >200 Wilcoxon P = 0.795; zones KW P = 0.512
 text  per-sample species per LOD-SC, <=200 m vs >200 m (Wilcoxon, BH):
    cls        p    p_BH
- 20-24 0.364346 0.45543
+ 16-20 0.364346 0.45543
  24-28 0.213516 0.35586
  32-36 0.094354 0.18871
  36-40 0.000527 0.00527
@@ -51,7 +51,7 @@ d-f  detection frequency per species (<=200 m, >200 m):
                Rhabdonella hebe 48-52 intermediate      Hyaline  92.9  60 FALSE
           Salpingella acuminata 36-40         core      Hyaline 100.0 100  TRUE
    Steenstrupiella steenstrupii 36-40 intermediate      Hyaline  39.3  36  TRUE
-           Stenosemella nivalis 20-24    satellite Agglutinated   3.6   0 FALSE
+           Stenosemella nivalis 16-20    satellite Agglutinated   3.6   0 FALSE
         Stenosemella ventricosa 36-40 intermediate Agglutinated  32.1  12  TRUE
           Tintinnidium mucicola 36-40 intermediate Agglutinated  75.0  24  TRUE
         Tintinnopsis cylindrica 40-44 intermediate Agglutinated  14.3  12 FALSE
@@ -73,7 +73,7 @@ text  CWM LOD vs depth, photic  rho = -0.33 (P = 0.083)
 text  CWM LOD vs depth, aphotic rho = +0.16 (P = 0.457)
 text  per-sample occupancy (class x zone):
          cls zone  occ n
-20-243 20-24  SRF 0.14 1
+16-203 16-20  SRF 0.14 1
 24-283 24-28  SRF 1.00 1
 32-363 32-36  SRF 0.57 1
 36-403 36-40  SRF 1.00 7
@@ -83,7 +83,7 @@ text  per-sample occupancy (class x zone):
 52-563 52-56  SRF 0.86 1
 56-603 56-60  SRF 1.00 1
 68-723 68-72  SRF 0.57 1
-20-244 20-24  EPI 0.00 0
+16-204 16-20  EPI 0.00 0
 24-284 24-28  EPI 0.90 2
 32-364 32-36  EPI 0.43 1
 36-404 36-40  EPI 1.00 7
@@ -93,7 +93,7 @@ text  per-sample occupancy (class x zone):
 52-564 52-56  EPI 0.43 1
 56-604 56-60  EPI 0.76 1
 68-724 68-72  EPI 0.29 1
-20-245 20-24 MESO 0.00 0
+16-205 16-20 MESO 0.00 0
 24-285 24-28 MESO 0.71 1
 32-365 32-36 MESO 0.43 1
 36-405 36-40 MESO 1.00 6
@@ -103,7 +103,7 @@ text  per-sample occupancy (class x zone):
 52-565 52-56 MESO 0.57 1
 56-605 56-60 MESO 0.29 1
 68-725 68-72 MESO 0.00 0
-20-246 20-24  BAT 0.00 0
+16-206 16-20  BAT 0.00 0
 24-286 24-28  BAT 0.90 1
 32-366 32-36  BAT 0.00 0
 36-406 36-40  BAT 1.00 6
@@ -113,7 +113,7 @@ text  per-sample occupancy (class x zone):
 52-566 52-56  BAT 0.30 1
 56-606 56-60  BAT 0.50 1
 68-726 68-72  BAT 0.10 1
-20-247 20-24  ABY 0.00 0
+16-207 16-20  ABY 0.00 0
 24-287 24-28  ABY 0.88 1
 32-367 32-36  ABY 0.38 1
 36-407 36-40  ABY 1.00 6
