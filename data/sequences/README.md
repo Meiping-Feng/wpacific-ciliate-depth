@@ -1,15 +1,13 @@
 # Sequence data
 
-This folder archives the processed data delivered with the sequencing report: the OTU table and the OTU representative sequences,
+This folder archives the processed data delivered with the sequencing report: the OTU table,
 together with the ciliate subset used in the analysis. Sample metadata are in
 `../environment.csv` (matched by sample ID).
 
 | File | Description |
 | --- | --- |
 | `otu_table_all_raw.tsv` | OTU table as delivered by the sequencing provider (tab-separated): 3,254 OTUs (rows) × 58 samples, raw (non-normalised) read counts, and the provider's taxonomy string (last column). |
-| `otu_rep_seqs_all.fasta` | Representative sequence of each of the 3,254 OTUs, as delivered. |
 | `ciliate_otu_reads.csv` | The 2,640 ciliate OTUs retained for analysis in the 53 analysed samples, with the curated class, order, family, genus and species assignment; `in_59_species_set` marks OTUs of the 59 species analysed after rarefaction. |
-| `ciliate_otu_rep_seqs.fasta` | Representative sequences of these 2,640 ciliate OTUs; header = OTU ID followed by the assigned species. All 59 analysed species are represented. |
 
 ## From the provider's table to `species_reads_raw.csv`
 

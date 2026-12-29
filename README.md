@@ -114,7 +114,7 @@ variable `NO_CACHE=1` to recompute everything.
 | `nst_group_x_zone.csv` | Precomputed by the authors with the NST package and supplied with the repository (Fig. 6c, d read it directly; no script here writes it). NST (`NST::tNST`, Jaccard presence-absence, PF null model, 1,000 randomisations; `nst.boot`, 1,000 bootstraps) for all species, aloricates and tintinnids by depth zone (`zone5`) and by layer (`layer2`, ≤200 m / >200 m): observed NST, bootstrap mean and SD (Fig. 6c, d). |
 | `nst_compare.csv` | Precomputed together with `nst_group_x_zone.csv` (`NST::nst.boot`, parameters as above) and supplied with the repository. Pairwise bootstrap comparisons of NST between zones and between layers from the same runs; `p.count` is the bootstrap P shown in Fig. 6d. |
 | `environment.csv` | One row per sample: station, CTD cast, depth, position, temperature and salinity (54 samples; one has no ciliate data and is not analysed). |
-| `sequences/` | OTU table and OTU representative sequences as delivered by the sequencing provider, and the ciliate OTU table and sequences behind `species_reads_raw.csv` (see `sequences/README.md`). |
+| `sequences/` | OTU table as delivered by the sequencing provider, and the ciliate OTU table behind `species_reads_raw.csv` (see `sequences/README.md`). |
 
 **`environment.csv`** — `OTU_ID` sample ID (matches the columns of the species
 tables); `Site` station label (APEI-3 and APEI-4 are two casts at one station and
